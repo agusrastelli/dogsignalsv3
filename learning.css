@@ -1,0 +1,42 @@
+/* Curriculum components inherit the established V3 design tokens. */
+#dogapp .edu-page{max-width:1120px; margin:0 auto; width:100%;min-width:0}
+#dogapp .edu-page h1{max-width:24ch}
+#dogapp .edu-page p,#dogapp .edu-page dd{max-width:75ch;line-height:1.6}
+#dogapp .edu-page .lead{max-width:65ch}
+#dogapp .edu-section{margin:28px 0;max-width:78ch}
+#dogapp .edu-section h2{font-size:clamp(22px,2.5vw,28px);line-height:1.25;margin-bottom:10px}
+#dogapp .edu-catalogue{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:28px 0}
+#dogapp .edu-catalogue .box{display:flex;flex-direction:column;align-items:flex-start;margin:0;background:#fff!important;min-width:0}
+#dogapp .edu-catalogue h2{font-size:26px;line-height:1.2;margin:4px 0 12px}
+#dogapp .edu-catalogue .primary{margin-top:auto}
+#dogapp .edu-catalogue [data-suggested]{border-color:#245443!important}
+#dogapp .edu-steps{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 16px}
+#dogapp .edu-steps li{display:flex;align-items:center;gap:9px;border:1px solid #65705F;padding:10px 16px;border-radius:30px;color:#202620;background:#FAFAF6}
+#dogapp .edu-steps li[aria-current]{background:#E5EDDF;font-weight:700;border:2px solid #245443}
+#dogapp .edu-steps li span{display:inline-grid;place-items:center;width:28px;height:28px;border:1px solid #65705F;border-radius:50%}
+#dogapp .edu-steps li[aria-current] span{background:#245443;color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:#245443}
+#dogapp .edu-worked{background:#E5EDDF!important;margin:28px 0!important}
+#dogapp .edu-question{background:#fff!important;margin:24px 0}
+#dogapp .edu-question fieldset{border:0;padding:0;margin:20px 0 0;min-width:0}
+#dogapp .edu-question legend{font-weight:700;font-size:22px;line-height:1.4;margin:0 0 16px;padding:0}
+#dogapp .edu-choice{display:flex;align-items:flex-start;gap:12px;border:1px solid #65705F;border-radius:12px;min-height:48px;padding:14px 16px;margin:10px 0;cursor:pointer;color:#202620;background:#fff}
+#dogapp .edu-choice input{position:static!important;appearance:auto!important;opacity:1!important;width:20px!important;height:20px!important;min-width:20px;margin:4px 0 0!important;accent-color:#245443;clip:auto!important}
+#dogapp .edu-choice:hover{background:#E5EDDF}
+#dogapp .edu-choice:has(input:checked){background:#E5EDDF;border:2px solid #245443;padding:13px 15px}
+#dogapp .edu-choice:focus-within{outline:3px solid #245443;outline-offset:3px}
+#dogapp .edu-feedback{background:#FFF2CC;border-left:4px solid #245443;border-radius:8px;padding:20px;margin:20px 0;color:#202620}
+#dogapp .edu-page .actions{display:flex;gap:16px;flex-wrap:wrap;margin:28px 0}
+#dogapp .edu-page .field{display:flex;flex-direction:column;gap:8px;margin:24px 0;max-width:75ch}
+#dogapp .edu-page textarea{box-sizing:border-box;min-height:120px;width:100%;padding:14px;border:1px solid #65705F;border-radius:10px;background:#fff;color:#202620;font:inherit;line-height:1.6;resize:vertical}
+#dogapp .edu-page input[type=file]{max-width:100%;font:inherit}
+#dogapp .edu-photo{display:block;max-width:100%;max-height:480px;object-fit:contain;margin:20px 0;border-radius:16px}
+#dogapp .edu-page details{margin:20px 0;padding:18px;border:1px solid #D9DED5;border-radius:12px;background:#fff}
+#dogapp .edu-page summary{min-height:44px;cursor:pointer;font-weight:700;line-height:1.5}
+#dogapp .edu-page details h2{font-size:24px;margin:24px 0 10px}
+#dogapp .edu-page summary:hover{color:#245443;background:#E5EDDF}
+#dogapp .edu-refs{padding-left:24px;overflow-wrap:anywhere}
+#dogapp .edu-refs li{margin:20px 0;line-height:1.5}
+#dogapp .edu-page dd{margin:6px 0 20px}
+#dogapp .edu-page :is(a,button,summary,textarea,input):focus-visible{outline:3px solid #245443!important;outline-offset:4px!important}
+#dogapp .edu-save{margin-top:24px;font-size:15px}
+@media(max-width:700px){#dogapp .edu-catalogue{grid-template-columns:1fr}#dogapp .edu-steps{gap:8px}#dogapp .edu-steps li{padding:8px 10px;font-size:15px}#dogapp .edu-page .box{padding:20px}#dogapp .edu-choice{padding:12px}#dogapp .edu-choice:has(input:checked){padding:11px}#dogapp .edu-page .actions>*{max-width:100%;white-space:normal}#dogapp .edu-page details{padding:14px}}
