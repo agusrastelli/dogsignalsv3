@@ -144,7 +144,7 @@ window.DOG_CURRICULUM = {
       "title": "Malkani et al. (2024). How does chronic pain impact the lives of dogs",
       "url": "https://doi.org/10.3389/fvets.2024.1374858",
       "kind": "Primary research",
-      "note": "Behavior and quality-of-life associations; not a diagnostic checklist for owners."
+      "note": "Observational associations, not a diagnostic checklist. The article has two 2024 corrigenda (10.3389/fvets.2024.1414314 and 10.3389/fvets.2024.1458084); consult the corrected record. Authors disclose involvement in the assessment tool."
     },
     "children": {
       "title": "Dogs Trust. Getting a dog when you have children",
