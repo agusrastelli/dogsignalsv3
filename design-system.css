@@ -222,3 +222,14 @@
 #dogapp .home-tools-links {display:flex;gap:12px 28px;flex-wrap:wrap;}
 @media(max-width:900px){#dogapp .is-home .home-focus{grid-template-columns:1fr}#dogapp .is-home .home-support{display:grid;grid-template-columns:1fr 1fr}#dogapp .is-home .home-support:has(>.ask-entry:only-child){grid-template-columns:1fr}}
 @media(max-width:600px){#dogapp .is-home .home-support{grid-template-columns:1fr}#dogapp .is-home .hero{min-height:0;padding:24px}#dogapp .is-home .route{min-height:0;padding:20px}#dogapp .home-tools-links{flex-direction:column;align-items:flex-start;gap:4px}}
+
+/* Chat composer: one field boundary, equally sized controls and aligned text. */
+#dogapp main.is-chat .composer {padding:16px 0 20px!important;box-shadow:none;background:var(--ds-bg);}
+#dogapp .composer-box {align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--ds-control);border-radius:16px;box-shadow:0 2px 8px rgba(32,38,32,.04);}
+#dogapp .composer-box .icon-btn {display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;min-height:44px;padding:0;border-radius:12px;}
+#dogapp .composer-box .icon-btn svg {width:22px!important;height:22px!important;}
+#dogapp .composer-box textarea {align-self:center;min-height:44px;max-height:160px;padding:10px 0;border:0;border-radius:0;box-shadow:none;background:transparent;line-height:1.5;}
+#dogapp .composer-box textarea:focus-visible {outline:none;}
+#dogapp .composer-box:focus-within {outline:2px solid var(--ds-action);outline-offset:2px;}
+#dogapp .composer .chat-disclaimer {display:none;}
+@media(max-width:600px){#dogapp .composer-box{gap:8px;padding:8px}#dogapp main.is-chat .composer{padding-bottom:16px!important}}
