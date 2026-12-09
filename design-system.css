@@ -163,3 +163,16 @@
  #dogapp .home-support .ask-go {margin-left:70px;}
  #dogapp .home-future>summary .badge {margin-left:0;}
 }
+
+/* Non-blocking welcome toast, outside the dashboard's document flow. */
+#dogapp .welcome-toast {position:fixed;top:24px;right:24px;z-index:45;width:min(390px,calc(100vw - 32px));display:flex;align-items:flex-start;gap:8px;padding:16px;background:var(--ds-support);border:1px solid var(--ds-control);border-radius:16px;box-shadow:0 8px 28px rgba(32,38,32,.14);animation:ds-toast-in .18s ease-out;}
+#dogapp .welcome-toast-message {display:flex;gap:12px;min-width:0;flex:1;align-items:flex-start;}
+#dogapp .welcome-toast-message>svg {width:24px!important;height:24px!important;flex-shrink:0;color:var(--ds-action)!important;margin-top:3px;}
+#dogapp .welcome-toast-message strong {display:block;font-size:17px;line-height:1.4;margin-bottom:4px;}
+#dogapp .welcome-toast-message p {margin:0;font-size:15px!important;line-height:1.5!important;}
+#dogapp .welcome-toast-close {display:grid;place-items:center;flex-shrink:0;width:44px;height:44px;min-height:44px;border:1px solid transparent;border-radius:10px;background:transparent;padding:0;}
+#dogapp .welcome-toast-close:hover {background:var(--ds-surface);border-color:var(--ds-control);}
+#dogapp .welcome-toast-close svg {width:20px!important;height:20px!important;}
+@keyframes ds-toast-in {from {opacity:0;transform:translateX(12px)}to {opacity:1;transform:translateX(0)}}
+@media(max-width:600px){#dogapp .welcome-toast {top:76px;right:16px;padding:12px;}}
+@media(prefers-reduced-motion:reduce){#dogapp .welcome-toast {animation:none;}}
