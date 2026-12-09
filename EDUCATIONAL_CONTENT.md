@@ -4,7 +4,7 @@ Fecha editorial: 8 de diciembre de 2026. Idioma de la interfaz y los contenidos:
 
 ## Alcance implementado
 
-20 lecciones: la lección fotográfica original sobre lip licking y 19 nuevas lecciones de situaciones escritas. Cada nueva lección incluye un objetivo observable, tres conceptos, un ejemplo razonado, una pregunta guiada, tres preguntas de práctica con feedback específico por opción, un recap y una propuesta de transferencia segura. Son 76 preguntas nuevas, no 76 lecciones.
+20 lecciones: la lección fotográfica original sobre lip licking y 19 nuevas lecciones con fotografías y situaciones hipotéticas. Cada nueva lección incluye un objetivo observable, tres conceptos, un ejemplo razonado, una pregunta guiada, tres preguntas de práctica con feedback específico por opción, un recap y una propuesta de transferencia segura. Son 76 preguntas nuevas, no 76 lecciones.
 
 | Recorrido | Contenido |
 | --- | --- |
@@ -26,7 +26,7 @@ El catálogo sustituye los apartados educativos marcados como “coming soon”.
 - El primer resultado se conserva al revisar respuestas. El resultado actual puede mejorar sin reescribir el primero.
 - No hay barrera de nota mínima: el feedback enseña y el recap permite continuar.
 - El recap incluye una acción segura y una invitación a recuperar el razonamiento otro día. No se pide provocar conductas ni repetir situaciones riesgosas.
-- Los escenarios escritos evalúan razonamiento sobre una descripción. No equivalen a demostrar reconocimiento visual de señales en tiempo real. La lección original conserva sus fotografías.
+- Cada lección usa una fotografía en Learn y Try with help, y otra diferente en Practice. La primera pregunta evalúa observación visible; las otras dos separan contexto hipotético y respuesta. Una imagen estática no demuestra reconocimiento de conductas en tiempo real. La lección original conserva sus fotografías.
 - Las estimaciones de 6–9 minutos son editoriales, todavía no se midieron con participantes.
 
 El diseño se informa en Pashler et al. (IES, 2007), especialmente ejemplos trabajados, recuperación y preguntas explicativas. Eso no constituye validación empírica de Dog Signals. El siguiente estudio de usabilidad debe evaluar comprensión, carga de lectura, calidad de distractores y transferencia a situaciones nuevas.
@@ -84,3 +84,10 @@ Los datos educativos se editan en `build_content.py`; ejecutar `python build_con
 - Sintaxis de todos los scripts integrados.
 
 La sesión simulada se utiliza solo en el test; no se publica un bypass de autenticación. Los tests no verifican credenciales reales ni la disponibilidad de Supabase. La revisión visual en navegador y las pruebas con usuarios deben distinguirse de las verificaciones de DOM y lógica.
+
+
+## Revisión del formato fotográfico
+
+Las 19 nuevas lecciones reproducen la secuencia visual original: dos ejemplos contrastados, fotografía con ampliación, razonamiento trabajado, práctica guiada con la misma foto, práctica independiente con otra foto y recap. Los conceptos adicionales se conservan en un desplegable. Se reutilizan algunas fotos en temas relacionados; ninguna pareja aprendizaje/práctica repite imagen dentro de una lección.
+
+Las 19 fotografías, autores, fuentes, licencias y cambios están en PHOTO_CREDITS.md y visual-content.json. Los resultados de la evaluación escrita anterior se conservan en previousAttempt; las respuestas no se trasladan a preguntas nuevas. La lección original y la integración Supabase no cambian.

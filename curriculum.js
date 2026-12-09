@@ -209,21 +209,38 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
-          "scene": "A photo shows a dog with an open mouth.",
-          "prompt": "What would help you interpret it?",
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
           "options": [
-            "Activity, temperature and the rest of the body.",
-            "The mouth alone proves happiness.",
-            "The mouth alone proves fear.",
+            "The photograph proves the dog feels completely safe.",
+            "The dog’s body is side-on while its head turns toward the camera.",
+            "The photograph establishes exactly what the dog will do next.",
+            "I'm not sure yet."
+          ],
+          "correct": 1,
+          "why": [
+            "Safety and emotion cannot be established from this frame alone.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: The dog’s body is side-on while its head turns toward the camera."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "What happened immediately before the head turned, and what happened afterward?",
+            "The camera model.",
+            "Whether the dog looks like a familiar breed.",
             "I'm not sure yet."
           ],
           "correct": 0,
           "why": [
-            "Context helps distinguish plausible explanations.",
-            "An open mouth can occur in several contexts.",
-            "A single feature does not establish fear.",
-            "It is okay to be unsure. Context helps distinguish plausible explanations."
-          ]
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. What happened immediately before the head turned, and what happened afterward?"
+          ],
+          "scene": "A dog becomes still when someone approaches its bed."
         },
         {
           "scene": "A dog becomes still when someone approaches its bed.",
@@ -241,23 +258,6 @@ window.DOG_CURRICULUM = {
             "You can reduce pressure without knowing the precise emotion.",
             "It is okay to be unsure. You can reduce pressure without knowing the precise emotion."
           ]
-        },
-        {
-          "scene": "Two dogs have different natural ear shapes.",
-          "prompt": "How should you compare them?",
-          "options": [
-            "Apply one ear angle to both.",
-            "Use each dog’s usual posture and other signals.",
-            "Ignore all body language.",
-            "I'm not sure yet."
-          ],
-          "correct": 1,
-          "why": [
-            "Anatomy changes how signals look.",
-            "Individual baseline and context matter together.",
-            "Differences call for better observation, not abandoning it.",
-            "It is okay to be unsure. Individual baseline and context matter together."
-          ]
         }
       ],
       "takeaway": "Observe first, consider several explanations, then choose a low-pressure response.",
@@ -266,7 +266,27 @@ window.DOG_CURRICULUM = {
         "body",
         "rspca",
         "lick"
-      ]
+      ],
+      "visual": {
+        "learn": "beagle-standing",
+        "practice": "beagle-side",
+        "focus": "Look at body position, paws and head together.",
+        "missing": "What happened immediately before the head turned, and what happened afterward?",
+        "comparisons": [
+          {
+            "title": "Before a walk",
+            "situation": "A dog stands and turns its head when a familiar lead is picked up.",
+            "meaning": "It may be orienting toward an expected activity.",
+            "reason": "The familiar routine adds a plausible explanation."
+          },
+          {
+            "title": "During an approach",
+            "situation": "A dog turns its head as someone leans toward it, then moves away.",
+            "meaning": "It may be seeking distance.",
+            "reason": "The approach and retreat change the interpretation."
+          }
+        ]
+      }
     },
     {
       "id": "space",
@@ -311,21 +331,38 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
-          "scene": "A dog hides under a table at a gathering.",
-          "prompt": "Which response respects its space?",
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
           "options": [
-            "Ask guests to coax it out by surrounding it.",
-            "Keep guests away and provide a quiet area.",
-            "Pull it out to socialize.",
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
+            "The dog is curled on bedding with its head lowered.",
+            "I'm not sure yet."
+          ],
+          "correct": 2,
+          "why": [
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Start with a neutral description: The dog is curled on bedding with its head lowered."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "Whether the bedding matches the room.",
+            "Whether an approaching person is allowing the dog to leave or rest undisturbed.",
+            "Whether the dog has ever tolerated a hug.",
             "I'm not sure yet."
           ],
           "correct": 1,
           "why": [
-            "A crowd can block the exit.",
-            "A protected retreat gives the dog an alternative.",
-            "Forced exposure can worsen the experience.",
-            "It is okay to be unsure. A protected retreat gives the dog an alternative."
-          ]
+            "That does not provide the relevant behavioral context.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. Whether an approaching person is allowing the dog to leave or rest undisturbed."
+          ],
+          "scene": "A child wants to hug a sleeping dog."
         },
         {
           "scene": "A child wants to hug a sleeping dog.",
@@ -343,23 +380,6 @@ window.DOG_CURRICULUM = {
             "A child should not carry responsibility for detecting risk.",
             "It is okay to be unsure. Adults should prevent intrusive interactions."
           ]
-        },
-        {
-          "scene": "A dog turns away, then growls after being followed.",
-          "prompt": "What is the useful lesson?",
-          "options": [
-            "Only the growl mattered.",
-            "The growl must be punished.",
-            "Earlier withdrawal was already a reason to pause.",
-            "I'm not sure yet."
-          ],
-          "correct": 2,
-          "why": [
-            "Waiting misses opportunities to reduce pressure.",
-            "Punishment does not resolve the underlying discomfort.",
-            "Respond to earlier changes and prevent repetition.",
-            "It is okay to be unsure. Respond to earlier changes and prevent repetition."
-          ]
         }
       ],
       "takeaway": "You do not need a definitive emotion label to give a dog room.",
@@ -368,7 +388,27 @@ window.DOG_CURRICULUM = {
         "body",
         "visitor-fear",
         "children"
-      ]
+      ],
+      "visual": {
+        "learn": "bed-side",
+        "practice": "curled-bed",
+        "focus": "Notice the dog’s position and the available resting space.",
+        "missing": "Whether an approaching person is allowing the dog to leave or rest undisturbed.",
+        "comparisons": [
+          {
+            "title": "Undisturbed rest",
+            "situation": "A dog lies on its bed while the room stays quiet.",
+            "meaning": "It may simply be resting.",
+            "reason": "No interaction is being imposed in this example."
+          },
+          {
+            "title": "Someone reaches in",
+            "situation": "A dog becomes still when a person reaches into its resting area.",
+            "meaning": "The interaction may be uncomfortable.",
+            "reason": "The change occurs with the approach; pause and provide room."
+          }
+        ]
+      }
     },
     {
       "id": "tail",
@@ -413,21 +453,38 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
-          "scene": "A dog has a naturally curled tail.",
-          "prompt": "What comparison is helpful?",
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
           "options": [
-            "A chart for straight tails only.",
-            "Tail height with no other information.",
-            "Its usual carriage and current body posture.",
+            "The dog’s nose is close to the ground.",
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
+            "I'm not sure yet."
+          ],
+          "correct": 0,
+          "why": [
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: The dog’s nose is close to the ground."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "A left-or-right wag rule applied to this still image.",
+            "Tail position alone, regardless of anatomy.",
+            "The movement over time, the whole body and what the dog usually looks like.",
             "I'm not sure yet."
           ],
           "correct": 2,
           "why": [
-            "Anatomy affects appearance.",
-            "Height alone is insufficient.",
-            "Compare changes within the individual.",
-            "It is okay to be unsure. Compare changes within the individual."
-          ]
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "Look beyond the still image. The movement over time, the whole body and what the dog usually looks like."
+          ],
+          "scene": "A loose-bodied dog approaches, then walks away."
         },
         {
           "scene": "A loose-bodied dog approaches, then walks away.",
@@ -445,23 +502,6 @@ window.DOG_CURRICULUM = {
             "Restraint can change the interaction.",
             "It is okay to be unsure. An earlier approach does not remove the option to leave."
           ]
-        },
-        {
-          "scene": "You cannot see the dog’s tail in a photo.",
-          "prompt": "What can you conclude?",
-          "options": [
-            "Nothing about dogs can ever be observed.",
-            "Other visible features and context may help, with limits.",
-            "The dog is hiding its intentions.",
-            "I'm not sure yet."
-          ],
-          "correct": 1,
-          "why": [
-            "You can still describe what is visible.",
-            "Partial information supports cautious observations, not certainty.",
-            "That interpretation adds an unsupported motive.",
-            "It is okay to be unsure. Partial information supports cautious observations, not certainty."
-          ]
         }
       ],
       "takeaway": "A wag belongs in a whole-body description, not a friendly/unfriendly shortcut.",
@@ -470,7 +510,27 @@ window.DOG_CURRICULUM = {
         "body",
         "rspca",
         "tail"
-      ]
+      ],
+      "visual": {
+        "learn": "beagle-side",
+        "practice": "sniffing-dog",
+        "focus": "Locate the tail, then return to the rest of the body. A still photo cannot show a wag.",
+        "missing": "The movement over time, the whole body and what the dog usually looks like.",
+        "comparisons": [
+          {
+            "title": "During exploration",
+            "situation": "A dog holds its tail up while investigating a smell.",
+            "meaning": "It may be engaged with the surroundings.",
+            "reason": "The rest of the activity matters, not tail position alone."
+          },
+          {
+            "title": "At a narrow greeting",
+            "situation": "A dog wags while its body stiffens and it leans away.",
+            "meaning": "The greeting may be too close.",
+            "reason": "Movement of the tail does not cancel the other changes."
+          }
+        ]
+      }
     },
     {
       "id": "play",
@@ -515,6 +575,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The photograph proves the dog feels completely safe.",
+            "Three dogs are close together and one has its front feet off the ground.",
+            "The photograph establishes exactly what the dog will do next.",
+            "I'm not sure yet."
+          ],
+          "correct": 1,
+          "why": [
+            "Safety and emotion cannot be established from this frame alone.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: Three dogs are close together and one has its front feet off the ground."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "Whether both dogs can pause, move away and choose to re-engage over time.",
+            "Which dog is bigger, by itself.",
+            "Whether one frame looks amusing.",
+            "I'm not sure yet."
+          ],
+          "correct": 0,
+          "why": [
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. Whether both dogs can pause, move away and choose to re-engage over time."
+          ],
+          "scene": "Two dogs pause and one walks away."
+        },
+        {
           "scene": "Two dogs pause and one walks away.",
           "prompt": "What should you allow?",
           "options": [
@@ -530,40 +624,6 @@ window.DOG_CURRICULUM = {
             "Restraint removes choice.",
             "It is okay to be unsure. Leaving is a legitimate choice."
           ]
-        },
-        {
-          "scene": "A dog growls while tugging, with loose movement and pauses.",
-          "prompt": "What information matters?",
-          "options": [
-            "The full interaction and changes over time.",
-            "Every growl means the same thing.",
-            "No growl can ever indicate a problem.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "Sound needs context and continued observation.",
-            "Growls occur in different contexts.",
-            "Some growls accompany discomfort or conflict.",
-            "It is okay to be unsure. Sound needs context and continued observation."
-          ]
-        },
-        {
-          "scene": "A usually responsive dog stops responding during rough play.",
-          "prompt": "What should change?",
-          "options": [
-            "Increase excitement to tire it out.",
-            "Wait until a fight begins.",
-            "Make the situation easier and arrange an early safe break.",
-            "I'm not sure yet."
-          ],
-          "correct": 2,
-          "why": [
-            "More intensity may worsen the situation.",
-            "Prevention is preferable to crisis intervention.",
-            "Reduced responsiveness is a reason to reduce intensity.",
-            "It is okay to be unsure. Reduced responsiveness is a reason to reduce intensity."
-          ]
         }
       ],
       "takeaway": "Observe both dogs, allow pauses and protect the option to leave.",
@@ -572,7 +632,27 @@ window.DOG_CURRICULUM = {
         "play",
         "attention",
         "introductions"
-      ]
+      ],
+      "visual": {
+        "learn": "tug-toy",
+        "practice": "dogs-field",
+        "focus": "Look at both dogs and the shared object. A single frame cannot show voluntary pauses.",
+        "missing": "Whether both dogs can pause, move away and choose to re-engage over time.",
+        "comparisons": [
+          {
+            "title": "A pause and return",
+            "situation": "Two dogs stop, move apart and both return with loose movement.",
+            "meaning": "Both may be choosing to continue.",
+            "reason": "The sequence and voluntary return add information."
+          },
+          {
+            "title": "One keeps leaving",
+            "situation": "One dog repeatedly retreats while the other follows closely.",
+            "meaning": "One participant may need a break.",
+            "reason": "Repeated withdrawal matters even if the other dog offers play signals."
+          }
+        ]
+      }
     },
     {
       "id": "sounds",
@@ -617,6 +697,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
+            "The dog lies on decking with a blue lead visible and its tongue out.",
+            "I'm not sure yet."
+          ],
+          "correct": 2,
+          "why": [
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Start with a neutral description: The dog lies on decking with a blue lead visible and its tongue out."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "The assumption that an open mouth always means barking.",
+            "An actual recording together with the body, setting and sequence of events.",
+            "The dog’s coat color.",
+            "I'm not sure yet."
+          ],
+          "correct": 1,
+          "why": [
+            "That does not provide the relevant behavioral context.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. An actual recording together with the body, setting and sequence of events."
+          ],
+          "scene": "A dog growls as a hand approaches its food."
+        },
+        {
           "scene": "A dog growls as a hand approaches its food.",
           "prompt": "What should happen first?",
           "options": [
@@ -632,40 +746,6 @@ window.DOG_CURRICULUM = {
             "Reduce the pressure around the resource.",
             "It is okay to be unsure. Reduce the pressure around the resource."
           ]
-        },
-        {
-          "scene": "A dog whines suddenly and struggles to move.",
-          "prompt": "Which response fits?",
-          "options": [
-            "Contact a veterinarian and avoid unnecessary handling.",
-            "Treat it as a training failure.",
-            "Play a louder sound.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "A new physical change requires medical assessment.",
-            "A training label can delay care.",
-            "Noise does not address the cause.",
-            "It is okay to be unsure. A new physical change requires medical assessment."
-          ]
-        },
-        {
-          "scene": "You want to discuss recurring barking with a professional.",
-          "prompt": "Which note helps most?",
-          "options": [
-            "Only whether it sounds annoying.",
-            "Timing, trigger, body changes, duration and recovery.",
-            "A guessed personality label.",
-            "I'm not sure yet."
-          ],
-          "correct": 1,
-          "why": [
-            "Annoyance does not describe the pattern.",
-            "A sequence supports assessment better than a label.",
-            "A label omits observable evidence.",
-            "It is okay to be unsure. A sequence supports assessment better than a label."
-          ]
         }
       ],
       "takeaway": "Listen, then look at the setting and the rest of the dog.",
@@ -674,7 +754,27 @@ window.DOG_CURRICULUM = {
         "growls",
         "merck",
         "guard"
-      ]
+      ],
+      "visual": {
+        "learn": "window-inside",
+        "practice": "leashed-rest",
+        "focus": "Notice what a photograph can show, and remember that it cannot supply the sound.",
+        "missing": "An actual recording together with the body, setting and sequence of events.",
+        "comparisons": [
+          {
+            "title": "Before an outing",
+            "situation": "A dog whines near the door before its usual walk.",
+            "meaning": "Anticipation is one possibility.",
+            "reason": "The familiar routine provides context."
+          },
+          {
+            "title": "After a departure",
+            "situation": "A dog whines, paces and cannot settle after a person leaves.",
+            "meaning": "Absence-related distress is a possibility to assess.",
+            "reason": "The sequence and accompanying behavior differ."
+          }
+        ]
+      }
     },
     {
       "id": "barking",
@@ -719,6 +819,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The dog is visible behind the window glass.",
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
+            "I'm not sure yet."
+          ],
+          "correct": 0,
+          "why": [
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: The dog is visible behind the window glass."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "A diagnosis made from this single photograph.",
+            "How loudly a person can repeat a cue.",
+            "What was outside, when the barking began and how the dog recovered.",
+            "I'm not sure yet."
+          ],
+          "correct": 2,
+          "why": [
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "Look beyond the still image. What was outside, when the barking began and how the dog recovered."
+          ],
+          "scene": "Barking stops when the street view is blocked."
+        },
+        {
           "scene": "Barking stops when the street view is blocked.",
           "prompt": "What does this show?",
           "options": [
@@ -734,40 +868,6 @@ window.DOG_CURRICULUM = {
             "Revenge is not supported by this observation.",
             "It is okay to be unsure. The result is useful but context-specific."
           ]
-        },
-        {
-          "scene": "A dog barks and paces throughout an absence.",
-          "prompt": "What is a better next step?",
-          "options": [
-            "Review safe video and seek help for possible distress.",
-            "Leave longer until it gives up.",
-            "Punish it after returning.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "The pattern merits assessment rather than a silence-only goal.",
-            "Longer exposure may worsen distress.",
-            "Delayed punishment does not explain the desired behavior.",
-            "It is okay to be unsure. The pattern merits assessment rather than a silence-only goal."
-          ]
-        },
-        {
-          "scene": "You want to teach coming away from a window.",
-          "prompt": "When should you start?",
-          "options": [
-            "Only during the loudest reaction.",
-            "When the dog is unable to engage.",
-            "During an easy, quiet period.",
-            "I'm not sure yet."
-          ],
-          "correct": 2,
-          "why": [
-            "High intensity makes a first lesson harder.",
-            "Unresponsiveness is a reason to simplify.",
-            "Begin where learning is possible, then change difficulty gradually.",
-            "It is okay to be unsure. Begin where learning is possible, then change difficulty gradually."
-          ]
         }
       ],
       "takeaway": "Change the setup, meet needs and teach an alternative in an easier moment.",
@@ -775,7 +875,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "merck",
         "avsab"
-      ]
+      ],
+      "visual": {
+        "learn": "window-inside",
+        "practice": "window-outside",
+        "focus": "Locate the dog relative to the window; barking is not visible in a still image.",
+        "missing": "What was outside, when the barking began and how the dog recovered.",
+        "comparisons": [
+          {
+            "title": "A passing vehicle",
+            "situation": "A dog barks when a vehicle stops outside its window.",
+            "meaning": "The outside event may be relevant.",
+            "reason": "The repeated timing provides a clue to investigate."
+          },
+          {
+            "title": "During an absence",
+            "situation": "A dog barks and paces shortly after its person leaves.",
+            "meaning": "The absence may be relevant.",
+            "reason": "A silence-only goal could miss distress."
+          }
+        ]
+      }
     },
     {
       "id": "visitors",
@@ -820,6 +940,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The photograph proves the dog feels completely safe.",
+            "The dog is seated and its head faces a raised hand.",
+            "The photograph establishes exactly what the dog will do next.",
+            "I'm not sure yet."
+          ],
+          "correct": 1,
+          "why": [
+            "Safety and emotion cannot be established from this frame alone.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: The dog is seated and its head faces a raised hand."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "What the dog does when the hand stops or moves away, and whether it can withdraw.",
+            "Whether the person describes themselves as a dog lover.",
+            "Whether accepting food guarantees comfort with touch.",
+            "I'm not sure yet."
+          ],
+          "correct": 0,
+          "why": [
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. What the dog does when the hand stops or moves away, and whether it can withdraw."
+          ],
+          "scene": "A dog takes a treat then moves away."
+        },
+        {
           "scene": "A dog takes a treat then moves away.",
           "prompt": "What should the visitor do?",
           "options": [
@@ -835,40 +989,6 @@ window.DOG_CURRICULUM = {
             "Food acceptance does not equal permission for contact.",
             "It is okay to be unsure. Food acceptance does not equal permission for contact."
           ]
-        },
-        {
-          "scene": "Behind a barrier, the dog is pacing and barking continuously.",
-          "prompt": "What should you reconsider?",
-          "options": [
-            "Distance, location and whether this setup is comfortable.",
-            "Assume any barrier guarantees wellbeing.",
-            "Move the guest closer.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "A barrier manages access, but the dog’s response still matters.",
-            "Physical separation alone may not reduce distress.",
-            "Closer exposure may increase pressure.",
-            "It is okay to be unsure. A barrier manages access, but the dog’s response still matters."
-          ]
-        },
-        {
-          "scene": "The dog has previously bitten a visitor.",
-          "prompt": "What is the responsible plan?",
-          "options": [
-            "Repeat the visit to see if it happens again.",
-            "Prevent contact and obtain individualized professional help.",
-            "Ask the visitor to be more dominant.",
-            "I'm not sure yet."
-          ],
-          "correct": 1,
-          "why": [
-            "Testing exposes people and the dog to avoidable risk.",
-            "Risk history calls for management and assessment.",
-            "Confrontation does not address the cause.",
-            "It is okay to be unsure. Risk history calls for management and assessment."
-          ]
         }
       ],
       "takeaway": "A successful visit can include no greeting at all.",
@@ -876,7 +996,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "visitors",
         "visitor-fear"
-      ]
+      ],
+      "visual": {
+        "learn": "bed-side",
+        "practice": "offered-treat",
+        "focus": "Identify the dog’s position and the nearby space or person without assuming it wants contact.",
+        "missing": "What the dog does when the hand stops or moves away, and whether it can withdraw.",
+        "comparisons": [
+          {
+            "title": "Choosing proximity",
+            "situation": "A dog approaches a seated visitor and can freely leave.",
+            "meaning": "It may be exploring the visitor.",
+            "reason": "Approach alone still does not establish a desire for touch."
+          },
+          {
+            "title": "Food then retreat",
+            "situation": "A dog takes food and withdraws as the visitor reaches out.",
+            "meaning": "Touch may be unwanted in that moment.",
+            "reason": "Eating does not override the withdrawal."
+          }
+        ]
+      }
     },
     {
       "id": "meet-dogs",
@@ -921,6 +1061,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
+            "One dog lies with its underside visible while other dogs are close to it.",
+            "I'm not sure yet."
+          ],
+          "correct": 2,
+          "why": [
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Start with a neutral description: One dog lies with its underside visible while other dogs are close to it."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "Which dog has the most striking coat.",
+            "How each dog approaches, pauses or retreats before and after this frame.",
+            "Whether one dog is described as friendly by its owner.",
+            "I'm not sure yet."
+          ],
+          "correct": 1,
+          "why": [
+            "That does not provide the relevant behavioral context.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. How each dog approaches, pauses or retreats before and after this frame."
+          ],
+          "scene": "One dog repeatedly retreats during an introduction."
+        },
+        {
           "scene": "One dog repeatedly retreats during an introduction.",
           "prompt": "What should change?",
           "options": [
@@ -936,40 +1110,6 @@ window.DOG_CURRICULUM = {
             "Restraint can increase pressure.",
             "It is okay to be unsure. Retreat is relevant feedback."
           ]
-        },
-        {
-          "scene": "Dogs arrive home after a calm parallel walk.",
-          "prompt": "What remains important?",
-          "options": [
-            "Separate resources and careful supervision.",
-            "Immediately share a food bowl.",
-            "Leave them alone together to bond.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "A new setting adds potential conflict points.",
-            "Food can change the interaction.",
-            "One meeting does not establish unsupervised safety.",
-            "It is okay to be unsure. A new setting adds potential conflict points."
-          ]
-        },
-        {
-          "scene": "Your dog enjoys some dogs but avoids others.",
-          "prompt": "What is a reasonable conclusion?",
-          "options": [
-            "It must greet every dog to improve.",
-            "It is permanently bad with dogs.",
-            "Preferences and contexts differ.",
-            "I'm not sure yet."
-          ],
-          "correct": 2,
-          "why": [
-            "Forced greetings can worsen experiences.",
-            "A broad label omits the pattern.",
-            "Social comfort is not an all-or-nothing trait.",
-            "It is okay to be unsure. Social comfort is not an all-or-nothing trait."
-          ]
         }
       ],
       "takeaway": "Distance and choice are useful parts of an introduction.",
@@ -977,7 +1117,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "introductions",
         "body"
-      ]
+      ],
+      "visual": {
+        "learn": "dogs-field",
+        "practice": "dogs-wrestling",
+        "focus": "Look at every dog, their distances and the room to move away.",
+        "missing": "How each dog approaches, pauses or retreats before and after this frame.",
+        "comparisons": [
+          {
+            "title": "Space on a walk",
+            "situation": "Two dogs move along a wide route with room between them.",
+            "meaning": "The distance may support a manageable interaction.",
+            "reason": "Both dogs have options to move."
+          },
+          {
+            "title": "A narrow entrance",
+            "situation": "The same dogs are brought close together in a gateway; one stiffens.",
+            "meaning": "The constrained setup may be difficult.",
+            "reason": "A comfortable walk did not guarantee comfort in a different space."
+          }
+        ]
+      }
     },
     {
       "id": "guarding",
@@ -1022,6 +1182,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The dog’s muzzle is lowered to a bowl on the ground.",
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
+            "I'm not sure yet."
+          ],
+          "correct": 0,
+          "why": [
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: The dog’s muzzle is lowered to a bowl on the ground."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "Whether taking the bowl repeatedly stops a reaction.",
+            "Whether all dogs of this size guard resources.",
+            "What changes when someone approaches, observed without provoking a test.",
+            "I'm not sure yet."
+          ],
+          "correct": 2,
+          "why": [
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "Look beyond the still image. What changes when someone approaches, observed without provoking a test."
+          ],
+          "scene": "Two household dogs compete around food."
+        },
+        {
           "scene": "Two household dogs compete around food.",
           "prompt": "Which setup is better?",
           "options": [
@@ -1037,40 +1231,6 @@ window.DOG_CURRICULUM = {
             "Separation prevents competition at meals.",
             "It is okay to be unsure. Separation prevents competition at meals."
           ]
-        },
-        {
-          "scene": "A dog may have swallowed a battery.",
-          "prompt": "What should you do?",
-          "options": [
-            "Contact emergency veterinary care immediately.",
-            "Wait for a training appointment.",
-            "Induce vomiting without instructions.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "A hazardous ingestion is a medical emergency.",
-            "Training cannot address ingestion risk.",
-            "Unsupervised treatment can cause harm.",
-            "It is okay to be unsure. A hazardous ingestion is a medical emergency."
-          ]
-        },
-        {
-          "scene": "You want to prevent guarding from getting worse.",
-          "prompt": "Which action should you avoid?",
-          "options": [
-            "Giving an undisturbed eating area.",
-            "Repeatedly taking food to test tolerance.",
-            "Seeking a reward-based behavior plan.",
-            "I'm not sure yet."
-          ],
-          "correct": 1,
-          "why": [
-            "Protected access is a management option.",
-            "Testing can create more conflict around resources.",
-            "Individual support can address the underlying concern.",
-            "It is okay to be unsure. Testing can create more conflict around resources."
-          ]
         }
       ],
       "takeaway": "Protect space around resources and avoid confrontational tests.",
@@ -1078,7 +1238,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "guard",
         "merck"
-      ]
+      ],
+      "visual": {
+        "learn": "dog-ball",
+        "practice": "bowl-garden",
+        "focus": "Locate the resource and the dog. Its presence alone does not establish guarding.",
+        "missing": "What changes when someone approaches, observed without provoking a test.",
+        "comparisons": [
+          {
+            "title": "A resource without approach",
+            "situation": "A dog uses a toy in a protected space.",
+            "meaning": "A resource is present; guarding is not established.",
+            "reason": "The object alone does not identify a behavior problem."
+          },
+          {
+            "title": "Change during approach",
+            "situation": "The dog stops chewing and stiffens as someone comes closer.",
+            "meaning": "The approach may be causing concern.",
+            "reason": "The behavioral change matters; do not test by reaching for the object."
+          }
+        ]
+      }
     },
     {
       "id": "alone",
@@ -1123,6 +1303,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The photograph proves the dog feels completely safe.",
+            "The dog is curled on bedding with its head lowered.",
+            "The photograph establishes exactly what the dog will do next.",
+            "I'm not sure yet."
+          ],
+          "correct": 1,
+          "why": [
+            "Safety and emotion cannot be established from this frame alone.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: The dog is curled on bedding with its head lowered."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "A safe record of behavior during an ordinary absence, including timing and other events.",
+            "One photograph taken before leaving.",
+            "The assumption that damage proves revenge.",
+            "I'm not sure yet."
+          ],
+          "correct": 0,
+          "why": [
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. A safe record of behavior during an ordinary absence, including timing and other events."
+          ],
+          "scene": "A dog becomes distressed after a very short absence."
+        },
+        {
           "scene": "A dog becomes distressed after a very short absence.",
           "prompt": "How should the plan change?",
           "options": [
@@ -1138,40 +1352,6 @@ window.DOG_CURRICULUM = {
             "Exhaustion is not learning comfort.",
             "It is okay to be unsure. The dog’s response should guide progression."
           ]
-        },
-        {
-          "scene": "A dog panics when confined in a crate.",
-          "prompt": "What should you avoid assuming?",
-          "options": [
-            "That a smaller crate will cure the distress.",
-            "That confinement can be part of the problem.",
-            "That an alternative setup may be needed.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "Confinement is not a universal solution.",
-            "Confinement-related distress is a relevant possibility.",
-            "Individualized alternatives can be necessary.",
-            "It is okay to be unsure. Confinement is not a universal solution."
-          ]
-        },
-        {
-          "scene": "Video shows calm rest, then barking only when work begins next door.",
-          "prompt": "What is useful?",
-          "options": [
-            "Ignore all environmental events.",
-            "Diagnose solely from barking.",
-            "Consider the noise event as well as the absence.",
-            "I'm not sure yet."
-          ],
-          "correct": 2,
-          "why": [
-            "Events during absence can matter.",
-            "A vocalization alone is not a diagnosis.",
-            "The sequence helps identify competing explanations.",
-            "It is okay to be unsure. The sequence helps identify competing explanations."
-          ]
         }
       ],
       "takeaway": "Comfort, not simply silence, is the goal.",
@@ -1179,7 +1359,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "merck",
         "guilt"
-      ]
+      ],
+      "visual": {
+        "learn": "window-inside",
+        "practice": "curled-bed",
+        "focus": "Describe where the dog is. A photo cannot reveal whether someone has left the home.",
+        "missing": "A safe record of behavior during an ordinary absence, including timing and other events.",
+        "comparisons": [
+          {
+            "title": "Someone is nearby",
+            "situation": "A dog rests while its caregiver is elsewhere in the same room.",
+            "meaning": "It is resting in this setting.",
+            "reason": "That does not tell us how it responds to a departure."
+          },
+          {
+            "title": "Following departure",
+            "situation": "A dog paces and repeatedly returns to the exit after its person leaves.",
+            "meaning": "It may be struggling with the absence.",
+            "reason": "Timing and sustained behavior warrant further assessment."
+          }
+        ]
+      }
     },
     {
       "id": "noise",
@@ -1224,6 +1424,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
+            "The dog’s head is turned toward the window.",
+            "I'm not sure yet."
+          ],
+          "correct": 2,
+          "why": [
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Start with a neutral description: The dog’s head is turned toward the window."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "The assumption that all dogs fear the same sounds.",
+            "Which sound occurred, its intensity and the dog’s response and recovery.",
+            "The idea that a photograph can identify the cause of fear.",
+            "I'm not sure yet."
+          ],
+          "correct": 1,
+          "why": [
+            "That does not provide the relevant behavioral context.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. Which sound occurred, its intensity and the dog’s response and recovery."
+          ],
+          "scene": "A dog seeks contact during thunder."
+        },
+        {
           "scene": "A dog seeks contact during thunder.",
           "prompt": "Which response is reasonable?",
           "options": [
@@ -1239,40 +1473,6 @@ window.DOG_CURRICULUM = {
             "Support can help; fear is not a simple voluntary trick.",
             "It is okay to be unsure. Support can help; fear is not a simple voluntary trick."
           ]
-        },
-        {
-          "scene": "Fireworks are expected next week and prior episodes were severe.",
-          "prompt": "What is a useful next step?",
-          "options": [
-            "Arrange veterinary advice and a practical safety plan now.",
-            "Wait until the event starts.",
-            "Try human sedatives without advice.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "Preparation allows an individualized plan.",
-            "Last-minute action limits options.",
-            "Human medication can be dangerous.",
-            "It is okay to be unsure. Preparation allows an individualized plan."
-          ]
-        },
-        {
-          "scene": "A dog tolerates a storm recording but fears real storms.",
-          "prompt": "What explains the difference?",
-          "options": [
-            "The dog is pretending.",
-            "Real storms include additional sensory cues and context.",
-            "All recordings are useless.",
-            "I'm not sure yet."
-          ],
-          "correct": 1,
-          "why": [
-            "Pretending is an unsupported motive.",
-            "A recording is an incomplete simulation.",
-            "Some dogs can benefit, but transfer is not guaranteed.",
-            "It is okay to be unsure. A recording is an incomplete simulation."
-          ]
         }
       ],
       "takeaway": "Support during the event; gradual, manageable learning between events.",
@@ -1280,7 +1480,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "noise",
         "merck"
-      ]
+      ],
+      "visual": {
+        "learn": "bed-side",
+        "practice": "window-inside",
+        "focus": "Notice the setting without assigning a sound or fear that is not documented in the image.",
+        "missing": "Which sound occurred, its intensity and the dog’s response and recovery.",
+        "comparisons": [
+          {
+            "title": "A quiet room",
+            "situation": "A dog lies on a bed in an ordinary quiet moment.",
+            "meaning": "Rest is a plausible description of the activity.",
+            "reason": "The image alone would not establish a fear trigger."
+          },
+          {
+            "title": "A loud event",
+            "situation": "During fireworks, the dog retreats to an interior room and trembles.",
+            "meaning": "The noise may be frightening.",
+            "reason": "The sound and change in behavior provide relevant context."
+          }
+        ]
+      }
     },
     {
       "id": "walks",
@@ -1325,6 +1545,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The dog’s nose is lowered into the grass and a harness is visible.",
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
+            "I'm not sure yet."
+          ],
+          "correct": 0,
+          "why": [
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: The dog’s nose is lowered into the grass and a harness is visible."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "Whether the route is the longest available.",
+            "The idea that refusing one treat diagnoses a specific emotion.",
+            "Distance from other dogs or events and how responsiveness changes along the route.",
+            "I'm not sure yet."
+          ],
+          "correct": 2,
+          "why": [
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "Look beyond the still image. Distance from other dogs or events and how responsiveness changes along the route."
+          ],
+          "scene": "You want a reliable turn-away cue."
+        },
+        {
           "scene": "You want a reliable turn-away cue.",
           "prompt": "Where should you introduce it?",
           "options": [
@@ -1340,40 +1594,6 @@ window.DOG_CURRICULUM = {
             "An intense reaction is a poor first lesson.",
             "It is okay to be unsure. Start where the dog can engage."
           ]
-        },
-        {
-          "scene": "A dog refuses its usual treat on a walk.",
-          "prompt": "What can you conclude?",
-          "options": [
-            "Check context, health and other behavior before interpreting.",
-            "The refusal proves one exact emotion.",
-            "The dog is deliberately disrespectful.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "Food response has several possible influences.",
-            "One sign cannot diagnose emotion.",
-            "A moral explanation does not help.",
-            "It is okay to be unsure. Food response has several possible influences."
-          ]
-        },
-        {
-          "scene": "A quieter route allows sniffing and easier movement.",
-          "prompt": "Is it a valid choice?",
-          "options": [
-            "No; every walk must maximize exposure.",
-            "No; calm routes prevent all learning.",
-            "Yes; a useful walk need not be the busiest or longest.",
-            "I'm not sure yet."
-          ],
-          "correct": 2,
-          "why": [
-            "More exposure is not always better.",
-            "Manageable settings support learning.",
-            "Difficulty should fit the individual.",
-            "It is okay to be unsure. Difficulty should fit the individual."
-          ]
         }
       ],
       "takeaway": "Choose distance and an easier route before the dog runs out of options.",
@@ -1382,7 +1602,27 @@ window.DOG_CURRICULUM = {
         "body",
         "avsab",
         "introductions"
-      ]
+      ],
+      "visual": {
+        "learn": "walk-trail",
+        "practice": "sniffing-beagle",
+        "focus": "Notice the equipment, surface and room around the dog.",
+        "missing": "Distance from other dogs or events and how responsiveness changes along the route.",
+        "comparisons": [
+          {
+            "title": "Space to explore",
+            "situation": "A dog sniffs on a quiet, spacious route.",
+            "meaning": "The setting may allow comfortable exploration.",
+            "reason": "Observe engagement and the ability to move away."
+          },
+          {
+            "title": "A close pass",
+            "situation": "On a narrow path, the same dog becomes tense as another dog approaches.",
+            "meaning": "More distance may be needed.",
+            "reason": "The change in proximity helps explain the different response."
+          }
+        ]
+      }
     },
     {
       "id": "settling",
@@ -1427,6 +1667,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The photograph proves the dog feels completely safe.",
+            "The dog’s body is on the bed and its head rests on the edge.",
+            "The photograph establishes exactly what the dog will do next.",
+            "I'm not sure yet."
+          ],
+          "correct": 1,
+          "why": [
+            "Safety and emotion cannot be established from this frame alone.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: The dog’s body is on the bed and its head rests on the edge."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "Recent routines, basic needs and changes from this dog’s usual behavior.",
+            "A fixed deadline that applies to every adoption.",
+            "The assumption that lying down proves adjustment is complete.",
+            "I'm not sure yet."
+          ],
+          "correct": 0,
+          "why": [
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. Recent routines, basic needs and changes from this dog’s usual behavior."
+          ],
+          "scene": "An adoption handout gives a fixed three-day adjustment target."
+        },
+        {
           "scene": "An adoption handout gives a fixed three-day adjustment target.",
           "prompt": "How should you use it?",
           "options": [
@@ -1442,40 +1716,6 @@ window.DOG_CURRICULUM = {
             "Adjustment varies and health changes need separate attention.",
             "It is okay to be unsure. Adjustment varies and health changes need separate attention."
           ]
-        },
-        {
-          "scene": "A new dog stops eating and seems unwell.",
-          "prompt": "What should you do?",
-          "options": [
-            "Ask a veterinarian rather than assuming it is only adjustment.",
-            "Wait weeks regardless of other signs.",
-            "Punish refusal to eat.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "Health and adjustment can overlap.",
-            "Delay may miss a medical problem.",
-            "Punishment does not address the cause.",
-            "It is okay to be unsure. Health and adjustment can overlap."
-          ]
-        },
-        {
-          "scene": "A dog behaved differently at the shelter.",
-          "prompt": "What is plausible?",
-          "options": [
-            "Someone must have lied.",
-            "The new setting and time can change what you observe.",
-            "Its personality is permanently fixed by the first day.",
-            "I'm not sure yet."
-          ],
-          "correct": 1,
-          "why": [
-            "Different behavior alone does not prove dishonesty.",
-            "Context affects behavior and observation.",
-            "One day is a limited sample.",
-            "It is okay to be unsure. Context affects behavior and observation."
-          ]
         }
       ],
       "takeaway": "Predictability and observation matter more than an adjustment deadline.",
@@ -1483,7 +1723,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "settling",
         "merck"
-      ]
+      ],
+      "visual": {
+        "learn": "curled-bed",
+        "practice": "bed-side",
+        "focus": "Notice the resting setup. Familiarity with a home and adjustment time are not visible.",
+        "missing": "Recent routines, basic needs and changes from this dog’s usual behavior.",
+        "comparisons": [
+          {
+            "title": "A quiet first evening",
+            "situation": "A newly adopted dog rests in an undisturbed area.",
+            "meaning": "The setup may support rest.",
+            "reason": "One calm moment does not establish full adjustment."
+          },
+          {
+            "title": "A concerning change",
+            "situation": "The dog stops eating and also appears unwell.",
+            "meaning": "A health concern may overlap with the transition.",
+            "reason": "Do not explain all changes as settling in."
+          }
+        ]
+      }
     },
     {
       "id": "rewards",
@@ -1528,6 +1788,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
+            "A ball is beneath the dog’s head, between its front legs.",
+            "I'm not sure yet."
+          ],
+          "correct": 2,
+          "why": [
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Start with a neutral description: A ball is beneath the dog’s head, between its front legs."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "Whether any object is equally rewarding for every dog.",
+            "What action happened before the reward and whether that action becomes more likely.",
+            "The person’s intention alone, without the dog’s response.",
+            "I'm not sure yet."
+          ],
+          "correct": 1,
+          "why": [
+            "That does not provide the relevant behavioral context.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. What action happened before the reward and whether that action becomes more likely."
+          ],
+          "scene": "A dog ignores a cue in a busy setting after learning it at home."
+        },
+        {
           "scene": "A dog ignores a cue in a busy setting after learning it at home.",
           "prompt": "What should you try?",
           "options": [
@@ -1543,40 +1837,6 @@ window.DOG_CURRICULUM = {
             "Volume does not solve excessive difficulty.",
             "It is okay to be unsure. Learning does not automatically transfer to every context."
           ]
-        },
-        {
-          "scene": "A dog does not want the toy offered as a reward.",
-          "prompt": "What matters?",
-          "options": [
-            "Choose something the dog values in that situation.",
-            "Insist any toy is equally rewarding.",
-            "Withhold all needs to make it comply.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "Reinforcement depends on the individual and context.",
-            "Preferences differ.",
-            "Deprivation of basic needs is not an appropriate strategy.",
-            "It is okay to be unsure. Reinforcement depends on the individual and context."
-          ]
-        },
-        {
-          "scene": "A dog freezes when someone reaches toward it.",
-          "prompt": "Is teaching sit enough?",
-          "options": [
-            "Yes; stillness proves it is fine.",
-            "Yes; obedience replaces assessment.",
-            "No; address comfort, context and possible causes as well.",
-            "I'm not sure yet."
-          ],
-          "correct": 2,
-          "why": [
-            "Stillness can accompany discomfort.",
-            "Skill training is not a diagnosis or full treatment.",
-            "A trained action does not establish emotional comfort.",
-            "It is okay to be unsure. A trained action does not establish emotional comfort."
-          ]
         }
       ],
       "takeaway": "Choose a small action, reward it promptly and adjust difficulty.",
@@ -1584,7 +1844,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "avsab",
         "welfare"
-      ]
+      ],
+      "visual": {
+        "learn": "offered-treat",
+        "practice": "dog-ball",
+        "focus": "Separate visible position and objects from the learning history that you cannot see.",
+        "missing": "What action happened before the reward and whether that action becomes more likely.",
+        "comparisons": [
+          {
+            "title": "A timely consequence",
+            "situation": "A dog places four paws on the ground and promptly receives a valued reward.",
+            "meaning": "That action may become more likely.",
+            "reason": "Timing and the dog’s response matter."
+          },
+          {
+            "title": "A reward much later",
+            "situation": "A reward arrives long after several different actions.",
+            "meaning": "The intended connection may be less clear.",
+            "reason": "The person’s intention is not enough to identify what was reinforced."
+          }
+        ]
+      }
     },
     {
       "id": "socialization",
@@ -1629,6 +1909,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The dog is sitting on grass with its head turned to one side.",
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
+            "I'm not sure yet."
+          ],
+          "correct": 0,
+          "why": [
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: The dog is sitting on grass with its head turned to one side."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "A target count of strangers regardless of the puppy’s response.",
+            "The assumption that more intense exposure is always better.",
+            "The puppy’s response over time, its options to move away and health precautions for the setting.",
+            "I'm not sure yet."
+          ],
+          "correct": 2,
+          "why": [
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "Look beyond the still image. The puppy’s response over time, its options to move away and health precautions for the setting."
+          ],
+          "scene": "You are unsure where an incompletely vaccinated puppy can go."
+        },
+        {
           "scene": "You are unsure where an incompletely vaccinated puppy can go.",
           "prompt": "Who can help assess local risk?",
           "options": [
@@ -1644,40 +1958,6 @@ window.DOG_CURRICULUM = {
             "Medical status and local disease patterns matter.",
             "It is okay to be unsure. Medical status and local disease patterns matter."
           ]
-        },
-        {
-          "scene": "A puppy meets many dogs but repeatedly hides.",
-          "prompt": "What should change?",
-          "options": [
-            "Reduce intensity and prioritize comfortable experiences.",
-            "Increase the count to meet a target.",
-            "Ignore hiding because exposure is always beneficial.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "Quality and the puppy’s response matter.",
-            "A quota can encourage overwhelming experiences.",
-            "Exposure can be negative as well as positive.",
-            "It is okay to be unsure. Quality and the puppy’s response matter."
-          ]
-        },
-        {
-          "scene": "An adult dog is worried by a new environment.",
-          "prompt": "Is learning still possible?",
-          "options": [
-            "No, learning ends after puppyhood.",
-            "Yes, with appropriate gradual support.",
-            "Only if forced through fear.",
-            "I'm not sure yet."
-          ],
-          "correct": 1,
-          "why": [
-            "Adult dogs continue to learn.",
-            "Early periods matter without eliminating later learning.",
-            "Flooding is not required for learning.",
-            "It is okay to be unsure. Early periods matter without eliminating later learning."
-          ]
         }
       ],
       "takeaway": "Positive, manageable experiences matter more than a checklist count.",
@@ -1685,7 +1965,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "social",
         "avsab"
-      ]
+      ],
+      "visual": {
+        "learn": "puppy-fence",
+        "practice": "puppy-sit",
+        "focus": "Notice the young dog’s surroundings. Exposure quality cannot be read from age or appearance alone.",
+        "missing": "The puppy’s response over time, its options to move away and health precautions for the setting.",
+        "comparisons": [
+          {
+            "title": "Watching at a distance",
+            "situation": "A puppy watches passing bicycles and can explore or move away.",
+            "meaning": "This may be a manageable exposure.",
+            "reason": "Choice and the puppy’s ongoing response matter."
+          },
+          {
+            "title": "Being held close",
+            "situation": "A puppy is held next to fast bicycles while trying to retreat.",
+            "meaning": "The exposure may be overwhelming.",
+            "reason": "More intensity does not automatically produce useful learning."
+          }
+        ]
+      }
     },
     {
       "id": "toilet",
@@ -1730,6 +2030,40 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
+          "options": [
+            "The photograph proves the dog feels completely safe.",
+            "The dog’s nose is lowered into the grass and a harness is visible.",
+            "The photograph establishes exactly what the dog will do next.",
+            "I'm not sure yet."
+          ],
+          "correct": 1,
+          "why": [
+            "Safety and emotion cannot be established from this frame alone.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: The dog’s nose is lowered into the grass and a harness is visible."
+          ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "Time since waking, meals and the last toilet opportunity, plus the dog’s individual pattern.",
+            "The assumption that every sniff predicts an accident.",
+            "The idea that one photograph proves reliable housetraining.",
+            "I'm not sure yet."
+          ],
+          "correct": 0,
+          "why": [
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. Time since waking, meals and the last toilet opportunity, plus the dog’s individual pattern."
+          ],
+          "scene": "A puppy is eliminating outdoors."
+        },
+        {
           "scene": "A puppy is eliminating outdoors.",
           "prompt": "When should a reward arrive?",
           "options": [
@@ -1745,40 +2079,6 @@ window.DOG_CURRICULUM = {
             "Rewarding beforehand does not mark completed elimination.",
             "It is okay to be unsure. Timing links the consequence to the action."
           ]
-        },
-        {
-          "scene": "A previously reliable adult dog starts having accidents.",
-          "prompt": "What should you consider?",
-          "options": [
-            "Health, routine and environmental changes.",
-            "That it is automatically spite.",
-            "That all previous learning vanished forever.",
-            "I'm not sure yet."
-          ],
-          "correct": 0,
-          "why": [
-            "A new pattern deserves assessment.",
-            "Spite is not established by an accident.",
-            "A broad conclusion ignores possible causes.",
-            "It is okay to be unsure. A new pattern deserves assessment."
-          ]
-        },
-        {
-          "scene": "A dog repeatedly strains without passing urine.",
-          "prompt": "What is appropriate?",
-          "options": [
-            "Wait for the next training session.",
-            "Remove water and observe for days.",
-            "Seek urgent veterinary advice.",
-            "I'm not sure yet."
-          ],
-          "correct": 2,
-          "why": [
-            "This is not just a training question.",
-            "Water restriction and delay can be harmful.",
-            "Possible urinary obstruction or other illness needs prompt care.",
-            "It is okay to be unsure. Possible urinary obstruction or other illness needs prompt care."
-          ]
         }
       ],
       "takeaway": "Provide opportunities, reward promptly and investigate new changes.",
@@ -1786,7 +2086,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "toilet",
         "merck"
-      ]
+      ],
+      "visual": {
+        "learn": "puppy-sit",
+        "practice": "sniffing-beagle",
+        "focus": "Notice the outdoor setting and nose position; the photo does not prove the dog needs to eliminate.",
+        "missing": "Time since waking, meals and the last toilet opportunity, plus the dog’s individual pattern.",
+        "comparisons": [
+          {
+            "title": "After waking",
+            "situation": "A puppy wakes, goes outside and eliminates in the chosen place.",
+            "meaning": "The routine provides a useful opportunity.",
+            "reason": "Prompt reinforcement after finishing can support learning."
+          },
+          {
+            "title": "A sudden new pattern",
+            "situation": "An adult dog with established habits begins having accidents.",
+            "meaning": "Health or environmental changes may be involved.",
+            "reason": "A new pattern deserves assessment rather than a moral label."
+          }
+        ]
+      }
     },
     {
       "id": "needs",
@@ -1831,38 +2151,38 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
-          "scene": "You introduce a new chew.",
-          "prompt": "What is important?",
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
           "options": [
-            "Assume anything sold for dogs is safe for every dog.",
-            "Leave an unfamiliar item unattended immediately.",
-            "Suitability, supervision and monitoring for damage or swallowing.",
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
+            "A ball is beneath the dog’s head, between its front legs.",
             "I'm not sure yet."
           ],
           "correct": 2,
           "why": [
-            "A label does not guarantee suitability.",
-            "Observation helps assess the item safely.",
-            "Individual chewing and health risks vary.",
-            "It is okay to be unsure. Individual chewing and health risks vary."
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Start with a neutral description: A ball is beneath the dog’s head, between its front legs."
           ]
         },
         {
-          "scene": "A dog enjoys sniffing during a quiet walk.",
-          "prompt": "What can you reasonably say?",
+          "prompt": "Which additional information would be most useful?",
           "options": [
-            "It is a useful individual enrichment opportunity.",
-            "It cures all anxiety disorders.",
-            "Only fast walking counts as exercise or enrichment.",
+            "How much harder the task could be made.",
+            "Voluntary engagement, suitability and whether the dog can settle afterward.",
+            "Whether every dog should enjoy the same activity.",
             "I'm not sure yet."
           ],
-          "correct": 0,
+          "correct": 1,
           "why": [
-            "Voluntary exploration can be part of a balanced routine.",
-            "That treatment claim goes beyond the evidence.",
-            "Different activities meet different needs.",
-            "It is okay to be unsure. Voluntary exploration can be part of a balanced routine."
-          ]
+            "That does not provide the relevant behavioral context.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. Voluntary engagement, suitability and whether the dog can settle afterward."
+          ],
+          "scene": "A puzzle consistently frustrates a dog."
         },
         {
           "scene": "A puzzle consistently frustrates a dog.",
@@ -1887,7 +2207,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "enrichment",
         "sniff"
-      ]
+      ],
+      "visual": {
+        "learn": "sniffing-dog",
+        "practice": "dog-ball",
+        "focus": "Identify the activity or object, then consider whether the individual chooses it.",
+        "missing": "Voluntary engagement, suitability and whether the dog can settle afterward.",
+        "comparisons": [
+          {
+            "title": "Choosing a search",
+            "situation": "A dog voluntarily explores an easy food-search activity.",
+            "meaning": "It may be a suitable enrichment option.",
+            "reason": "Participation and recovery help assess the fit."
+          },
+          {
+            "title": "Struggling with a puzzle",
+            "situation": "A dog abandons a difficult puzzle and repeatedly bites the container.",
+            "meaning": "The task may need to be easier or different.",
+            "reason": "Difficulty itself is not the objective."
+          }
+        ]
+      }
     },
     {
       "id": "handling",
@@ -1932,38 +2272,38 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
-          "scene": "A dog suddenly objects to ear touch after previously tolerating it.",
-          "prompt": "What deserves consideration?",
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
           "options": [
-            "Automatic stubbornness.",
-            "Pain or another medical change.",
-            "A need for stronger restraint as the first solution.",
-            "I'm not sure yet."
-          ],
-          "correct": 1,
-          "why": [
-            "A label can miss a physical cause.",
-            "A change in sensitivity warrants veterinary assessment.",
-            "Force does not address possible pain.",
-            "It is okay to be unsure. A change in sensitivity warrants veterinary assessment."
-          ]
-        },
-        {
-          "scene": "The dog takes food but remains rigid during brushing.",
-          "prompt": "What can you infer?",
-          "options": [
-            "Eating alone does not prove comfort.",
-            "Treats guarantee consent.",
-            "Rigidity is always relaxation.",
+            "Two people are beside the seated dog, with their hands near its body.",
+            "The photograph proves the dog feels completely safe.",
+            "The photograph establishes exactly what the dog will do next.",
             "I'm not sure yet."
           ],
           "correct": 0,
           "why": [
-            "Consider posture and the ability to withdraw as well.",
-            "Food acceptance has limited meaning.",
-            "Stillness can accompany discomfort.",
-            "It is okay to be unsure. Consider posture and the ability to withdraw as well."
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "Safety and emotion cannot be established from this frame alone.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: Two people are beside the seated dog, with their hands near its body."
           ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "The assumption that stillness always means agreement.",
+            "The belief that training always replaces necessary veterinary care.",
+            "The dog’s response before and during contact, whether a pause is possible, and whether care is urgent.",
+            "I'm not sure yet."
+          ],
+          "correct": 2,
+          "why": [
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "Look beyond the still image. The dog’s response before and during contact, whether a pause is possible, and whether care is urgent."
+          ],
+          "scene": "A dog needs urgent wound care."
         },
         {
           "scene": "A dog needs urgent wound care.",
@@ -1988,7 +2328,27 @@ window.DOG_CURRICULUM = {
       "sources": [
         "handling",
         "pain"
-      ]
+      ],
+      "visual": {
+        "learn": "offered-treat",
+        "practice": "vet-exam",
+        "focus": "Notice the human hand and the dog’s position. Food or stillness alone does not establish comfort.",
+        "missing": "The dog’s response before and during contact, whether a pause is possible, and whether care is urgent.",
+        "comparisons": [
+          {
+            "title": "An optional practice",
+            "situation": "A dog can approach a hand and move away; the person pauses when it withdraws.",
+            "meaning": "The dog has an effective way to stop.",
+            "reason": "Predictable pauses can support cooperative practice."
+          },
+          {
+            "title": "Necessary medical care",
+            "situation": "A dog needs urgent examination for an injury.",
+            "meaning": "A clinical handling plan may be necessary.",
+            "reason": "Urgent care differs from optional training and requires professional decisions."
+          }
+        ]
+      }
     },
     {
       "id": "health",
@@ -2033,21 +2393,38 @@ window.DOG_CURRICULUM = {
       },
       "practice": [
         {
-          "scene": "An older dog appears disoriented.",
-          "prompt": "What can you conclude?",
+          "scene": "Look at the practice photo before adding a story.",
+          "prompt": "Which statement describes what is visible in this photograph?",
           "options": [
-            "It definitely has cognitive dysfunction.",
-            "Nothing can ever help older dogs.",
-            "It needs assessment; age does not identify one cause.",
+            "The photograph proves the dog feels completely safe.",
+            "The dog is curled on bedding with its head lowered.",
+            "The photograph establishes exactly what the dog will do next.",
             "I'm not sure yet."
           ],
-          "correct": 2,
+          "correct": 1,
           "why": [
-            "A diagnosis requires evaluation.",
-            "Support depends on the cause and individual needs.",
-            "Medical, sensory and other factors may overlap.",
-            "It is okay to be unsure. Medical, sensory and other factors may overlap."
+            "Safety and emotion cannot be established from this frame alone.",
+            "This describes visible position or objects without adding an unobserved emotion or prediction.",
+            "A still photograph cannot establish the next action.",
+            "Start with a neutral description: The dog is curled on bedding with its head lowered."
           ]
+        },
+        {
+          "prompt": "Which additional information would be most useful?",
+          "options": [
+            "Whether this is a new change in movement, sleep, appetite or tolerance of contact.",
+            "A diagnosis from coat color or body position alone.",
+            "The assumption that lying down rules out pain.",
+            "I'm not sure yet."
+          ],
+          "correct": 0,
+          "why": [
+            "This information helps connect the visible moment with the individual and the sequence of events.",
+            "That does not provide the relevant behavioral context.",
+            "That would not establish the dog’s comfort or the cause of its behavior.",
+            "Look beyond the still image. Whether this is a new change in movement, sleep, appetite or tolerance of contact."
+          ],
+          "scene": "You want a video for the veterinarian."
         },
         {
           "scene": "You want a video for the veterinarian.",
@@ -2065,23 +2442,6 @@ window.DOG_CURRICULUM = {
             "Urgent needs come before documentation.",
             "It is okay to be unsure. Useful records should not create harm or delay care."
           ]
-        },
-        {
-          "scene": "A dog suddenly collapses and struggles to breathe.",
-          "prompt": "What takes priority?",
-          "options": [
-            "Completing an online behavior quiz.",
-            "Emergency veterinary care.",
-            "Waiting for a routine training visit.",
-            "I'm not sure yet."
-          ],
-          "correct": 1,
-          "why": [
-            "Learning activities must not delay care.",
-            "Acute severe signs require urgent care.",
-            "A training appointment is not emergency care.",
-            "It is okay to be unsure. Acute severe signs require urgent care."
-          ]
         }
       ],
       "takeaway": "A change from normal is useful information, not a diagnosis.",
@@ -2090,7 +2450,27 @@ window.DOG_CURRICULUM = {
         "merck",
         "pain",
         "senior"
-      ]
+      ],
+      "visual": {
+        "learn": "beagle-standing",
+        "practice": "curled-bed",
+        "focus": "Describe posture without diagnosing health, age or pain from appearance.",
+        "missing": "Whether this is a new change in movement, sleep, appetite or tolerance of contact.",
+        "comparisons": [
+          {
+            "title": "A familiar resting pattern",
+            "situation": "A dog lies down at its usual resting time.",
+            "meaning": "This may fit its ordinary routine.",
+            "reason": "The individual’s baseline supplies context."
+          },
+          {
+            "title": "A new change",
+            "situation": "The dog now avoids steps and reacts to previously tolerated touch.",
+            "meaning": "A physical contributor should be considered.",
+            "reason": "Changes from baseline can justify medical assessment."
+          }
+        ]
+      }
     }
   ],
   "guides": [
@@ -2379,5 +2759,236 @@ window.DOG_CURRICULUM = {
       "Generalization",
       "Using learning across different settings; it often needs additional practice."
     ]
-  ]
+  ],
+  "photos": {
+    "bed-side": {
+      "title": "File:Dog sleeping in bed face (2).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dog_sleeping_in_bed_face_(2).jpg",
+      "author": "Usernet123u",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Dog_sleeping_in_bed_face_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/bed-side.jpg",
+      "alt": "A light-colored dog lies on a bed with its head resting on the raised edge.",
+      "observation": "The dog’s body is on the bed and its head rests on the edge.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "curled-bed": {
+      "title": "File:Dog asleep on bed.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dog_asleep_on_bed.jpg",
+      "author": "HutchDoesStuff",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Dog_asleep_on_bed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/curled-bed.jpg",
+      "alt": "A brown-and-black dog lies curled on bedding with its head down.",
+      "observation": "The dog is curled on bedding with its head lowered.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "dogs-wrestling": {
+      "title": "File:Dogs playfully wrestling on green grass.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dogs_playfully_wrestling_on_green_grass.jpg",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/Dogs_playfully_wrestling_on_green_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/dogs-wrestling.jpg",
+      "alt": "Several dogs are in close contact on grass; one is lying with its underside visible.",
+      "observation": "One dog lies with its underside visible while other dogs are close to it.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "dogs-field": {
+      "title": "File:Siberian Huskies Play on Riverside Park Grass 20091212.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Siberian_Huskies_Play_on_Riverside_Park_Grass_20091212.jpg",
+      "author": "玄史生",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/96/Siberian_Huskies_Play_on_Riverside_Park_Grass_20091212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/dogs-field.jpg",
+      "alt": "Three dogs are close together on grass; the dog on the right has its front feet lifted.",
+      "observation": "Three dogs are close together and one has its front feet off the ground.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "dog-ball": {
+      "title": "File:Dog-playing-soccer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dog-playing-soccer.jpg",
+      "author": "Karen Arnold",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Dog-playing-soccer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/dog-ball.jpg",
+      "alt": "A long-haired dog stands over a ball on grass, with its front legs spread apart.",
+      "observation": "A ball is beneath the dog’s head, between its front legs.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "walk-trail": {
+      "title": "File:Dog on leash, walking in the Red Rocks Park, Morrison, Colorado 16.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dog_on_leash,_walking_in_the_Red_Rocks_Park,_Morrison,_Colorado_16.jpg",
+      "author": "Lovemedead",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Dog_on_leash%2C_walking_in_the_Red_Rocks_Park%2C_Morrison%2C_Colorado_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/walk-trail.jpg",
+      "alt": "A dog wearing a harness and lead stands beside a person on a dirt trail.",
+      "observation": "A lead connects to the dog’s harness beside a person on a trail.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "leashed-rest": {
+      "title": "File:Dog on a leash.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dog_on_a_leash.jpg",
+      "author": "chifei",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/36/Dog_on_a_leash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/leashed-rest.jpg",
+      "alt": "A black-and-white dog lies on wooden decking with a blue lead visible and its tongue extended.",
+      "observation": "The dog lies on decking with a blue lead visible and its tongue out.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "offered-treat": {
+      "title": "File:Treat for the good boy (Unsplash).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Treat_for_the_good_boy_(Unsplash).jpg",
+      "author": "Pete Bellis petebellis",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/Treat_for_the_good_boy_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/offered-treat.jpg",
+      "alt": "A small dog wearing a blue patterned coat sits facing a raised human hand outdoors.",
+      "observation": "The dog is seated and its head faces a raised hand.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "vet-exam": {
+      "title": "File:Guantanamo dog handler comforts his partner during a veterinary exam.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Guantanamo_dog_handler_comforts_his_partner_during_a_veterinary_exam.jpg",
+      "author": "Staff Sgt. Stephen E. Lewald",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/61/Guantanamo_dog_handler_comforts_his_partner_during_a_veterinary_exam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/vet-exam.jpg",
+      "alt": "A seated dog has two people beside it, with their hands near its body.",
+      "observation": "Two people are beside the seated dog, with their hands near its body.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "puppy-sit": {
+      "title": "File:Great-dane-puppy-dog.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Great-dane-puppy-dog.jpg",
+      "author": "Karen Arnold",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Great-dane-puppy-dog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/puppy-sit.jpg",
+      "alt": "A spotted young dog sits on grass with its head raised and turned to the side.",
+      "observation": "The dog is sitting on grass with its head turned to one side.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "puppy-fence": {
+      "title": "File:Shiba inu puppy black and tan yoshi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shiba_inu_puppy_black_and_tan_yoshi.jpg",
+      "author": "Supertimum",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Shiba_inu_puppy_black_and_tan_yoshi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/puppy-fence.jpg",
+      "alt": "A black-and-tan young dog sits on grass in front of a white fence.",
+      "observation": "The dog is sitting on grass with a fence behind it.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "window-inside": {
+      "title": "File:Picography-dog-looking-out-window-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Picography-dog-looking-out-window-1.jpg",
+      "author": "Picography",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Picography-dog-looking-out-window-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/window-inside.jpg",
+      "alt": "A tan-and-white dog is shown in profile facing a window from inside.",
+      "observation": "The dog’s head is turned toward the window.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "window-outside": {
+      "title": "File:Dog Looking through Window (32676016296).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dog_Looking_through_Window_(32676016296).jpg",
+      "author": "GPS 56 from New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Dog_Looking_through_Window_%2832676016296%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/window-outside.jpg",
+      "alt": "A light-colored dog is visible through a window in a house.",
+      "observation": "The dog is visible behind the window glass.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "beagle-standing": {
+      "title": "File:Beagle standing alone.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Beagle_standing_alone.jpg",
+      "author": "Slyronit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Beagle_standing_alone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/beagle-standing.jpg",
+      "alt": "A tricolor dog stands on grass with one front paw raised and its head turned to the side.",
+      "observation": "One front paw is lifted while the other paws support the dog on the grass.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "beagle-side": {
+      "title": "File:Beagle standing alone 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Beagle_standing_alone_2.jpg",
+      "author": "Slyronit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Beagle_standing_alone_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/beagle-side.jpg",
+      "alt": "A tricolor dog is shown standing sideways on grass, with its head turned toward the camera.",
+      "observation": "The dog’s body is side-on while its head turns toward the camera.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "sniffing-dog": {
+      "title": "File:New Guinea Singing Dog sniffing the ground.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:New_Guinea_Singing_Dog_sniffing_the_ground.jpg",
+      "author": "Oldsingerman20",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/New_Guinea_Singing_Dog_sniffing_the_ground.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/sniffing-dog.jpg",
+      "alt": "A reddish-brown dog stands on grass with its nose close to the ground and its tail raised.",
+      "observation": "The dog’s nose is close to the ground.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "sniffing-beagle": {
+      "title": "File:Beagle sniffing in the grass.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Beagle_sniffing_in_the_grass.jpg",
+      "author": "Slyronit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Beagle_sniffing_in_the_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/sniffing-beagle.jpg",
+      "alt": "A tricolor dog wearing a harness has its nose lowered into the grass.",
+      "observation": "The dog’s nose is lowered into the grass and a harness is visible.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "tug-toy": {
+      "title": "File:Dogs playing.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Dogs_playing.JPG",
+      "author": "Brandt Luke Zorn",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/83/Dogs_playing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/tug-toy.jpg",
+      "alt": "Two golden-colored dogs lie facing each other, each with its mouth on the same toy.",
+      "observation": "Both dogs have their mouths on the same toy.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    },
+    "bowl-garden": {
+      "title": "File:This is a glass slide showing a dog eating from a bowl in a garden. (7447777954).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:This_is_a_glass_slide_showing_a_dog_eating_from_a_bowl_in_a_garden._(7447777954).jpg",
+      "author": "Tyne & Wear Archives & Museums",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/This_is_a_glass_slide_showing_a_dog_eating_from_a_bowl_in_a_garden._%287447777954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "src": "./assets/lessons/bowl-garden.jpg",
+      "alt": "In a black-and-white photograph, a dog stands on grass with its muzzle lowered to a bowl.",
+      "observation": "The dog’s muzzle is lowered to a bowl on the ground.",
+      "changes": "Wikimedia preview resized from the original; no cropping or content changes by Dog Signals."
+    }
+  },
+  "assessmentVersion": "photo-v1"
 };
