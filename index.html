@@ -2055,9 +2055,17 @@ const learning=window.DogLearning.create({
  go,refresh:render,focus:focusHeading
 });
 
+function dashboardLesson(){
+ const progress=acct()?.progress||{}, saved=progress.curriculum||{}, data=window.DOG_CURRICULUM;
+ const currentLesson=data.lessons.filter(l=>saved[l.id]?.assessmentVersion===data.assessmentVersion&&!saved[l.id]?.completed&&saved[l.id]?.updatedAt).sort((a,b)=>(saved[b.id].updatedAt||'').localeCompare(saved[a.id].updatedAt||''))[0];
+ const originalDone=!!progress.lipLicking?.completed||completed;
+ const next=currentLesson||(originalDone?data.lessons.find(l=>!(saved[l.id]?.assessmentVersion===data.assessmentVersion&&saved[l.id]?.completed)):null);
+ return next?{title:next.title,description:next.objective,go:'edu-'+next.id,label:currentLesson?'CONTINUE LEARNING':'YOUR NEXT LESSON',action:currentLesson?'Continue lesson':'Start lesson',meta:'Learn - Try with help - Practice - Recap'}:{title:'Lip licking. More than one possibility.',description:'Learn the signal, try one with help, then practice on your own.',go:'lesson',label:originalDone?'REVISIT AND PRACTICE':'START HERE',action:originalDone?'Revisit lesson':'Start lesson',meta:'Learn - Try with help - Practice - Recap'};
+}
+
 function render(){
 if(!authUser&&!AUTH_PAGES.includes(page))page='signin';
-const onb=['welcome','ob','ready','signup','signin','account-done','check-email','auth-loading','forgot','new-password'].includes(page);root.classList.toggle('is-onboarding',onb);screen.classList.toggle('is-chat',page==='ask');
+const onb=['welcome','ob','ready','signup','signin','account-done','check-email','auth-loading','forgot','new-password'].includes(page);root.classList.toggle('is-onboarding',onb);screen.classList.toggle('is-chat',page==='ask');screen.classList.toggle('is-home',page==='home');
 const navKey=page==='ask'?'ask':page==='home'||page.startsWith('concept')?'home':page==='guide'?'guide':page==='research'?'':'paths';
 root.querySelectorAll('nav button').forEach(b=>{b.dataset.go===navKey?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')});
 sideProfile.innerHTML=profile?`<div class="side-profile">${avatar(profile)}<div><strong>${N()==='your dog'?'Your dog':N()}</strong><button class="link cursor-interaction" data-action="edit-profile">Edit profile</button></div></div>`:`<div class="side-profile"><span class="avatar avatar-empty" aria-hidden="true"><i data-lucide="dog"></i></span><div><strong>Your dog</strong><button class="link cursor-interaction" data-action="start-ob">Personalize</button></div></div>`;
@@ -2082,16 +2090,16 @@ if(page==='new-password')h+=`<div class="ob"><div class="ob-card"><div class="ob
 
 if(page==='account-done')h+=`<div class="ob"><div class="ob-card"><div class="ob-figure">${profile?avatar(profile,'lg'):`<span class="ob-icon"><i data-lucide="circle-check" aria-hidden="true"></i></span>`}</div><h1>You’re all set${uname()?', '+uname():''}.</h1><p class="lead">${profile?cap(poss(n))+' profile is':'Your profile is'} saved to your account${session.practice?', along with your lesson progress':''}. Next time, sign in with your email to pick up where you left off.</p><div class="ob-actions"><span></span><button class="primary cursor-interaction" data-go="home">Go to ${profile?poss(n)+' home':'home'} →</button></div></div></div>`;
 
-if(page==='home'){const p=profile,prog=(acct()&&acct().progress&&acct().progress.lipLicking)||(session.practice?{firstScore:session.practice.firstScore}:null);
+if(page==='home'){const p=profile,featured=dashboardLesson();
 if(welcomeBack)h+=`<div class="welcome-toast"><div class="welcome-toast-message" role="status" aria-live="polite" aria-atomic="true"><i data-lucide="circle-check" aria-hidden="true"></i><div><strong>Welcome back${uname()?', '+uname():''}.</strong><p>${p?cap(poss(n))+' profile and progress are':'Your progress is'} loaded.</p></div></div><button class="welcome-toast-close" data-action="dismiss-welcome" aria-label="Dismiss welcome notification"><i data-lucide="x" aria-hidden="true"></i></button></div>`;
 h+=p?`<div class="hello">${avatar(p,'md')}<div>${profileLine(p)?`<p class="eyebrow">${profileLine(p)}</p>`:''}<h1>Understand ${n},<br> one moment at a time.</h1></div></div>`:`<h1>Understand your dog,<br> one moment at a time.</h1>`;
-h+=`<div class="home-focus"><section class="box hero"><div><span class="tag">START HERE</span><h2>Lip licking. More than one possibility.</h2><p>Learn the signal, try one with help, then practice on your own.</p><button class="primary cursor-interaction" data-go="lesson">${completed?'Revisit lesson':'Start lesson'} →</button>${prog?`<p class="progress-line"><i data-lucide="circle-check" aria-hidden="true"></i>Completed · First try: ${prog.firstScore} of 3${acct()?' · Saved to your account':''}</p>`:`<p class="muted" style="margin:14px 0 0">Body language · Learn + practice · A few minutes</p>`}</div><img class="dog" src="${dog}" alt=""></section>`;
+h+=`<div class="home-focus"><section class="box hero"><div><span class="tag">${featured.label}</span><h2>${esc(featured.title)}</h2><p>${esc(featured.description)}</p><button class="primary cursor-interaction" data-go="${featured.go}">${featured.action} →</button><p class="muted" style="margin:16px 0 0">${featured.meta}</p></div><img class="dog" src="${dog}" alt=""></section>`;
 h+=`<div class="home-support"><button class="ask-entry cursor-interaction" data-go="ask"><span class="bot-avatar" aria-hidden="true"><i data-lucide="message-circle"></i></span><span class="ask-text"><strong>Have a question about ${n}?</strong><span class="muted">Ask about barking, walks, signals and more.</span></span><span class="ask-go">Ask →</span></button>`;
 if(!p)h+=`<div class="strip personalize"><div class="guide-text"><i data-lucide="dog" class="guide-icon" aria-hidden="true"></i><div><strong>Make it about your dog.</strong><div class="muted">Answer a few questions to get suggestions. About 1 minute.</div></div></div><button class="primary cursor-interaction" data-action="start-ob">Personalize →</button></div>`;
 h+=`</div></div>`;
-if(p){const s=suggestions(p);h+=`<div class="section-head"><h2>Suggested for ${n}</h2><button class="link cursor-interaction" data-action="edit-profile">Edit ${poss(n)} profile</button></div><div class="routes suggest">${s.map(x=>`<button class="box route cursor-interaction" data-go="${x.go}" data-topic="${esc(x.topic)}"><i data-lucide="${x.icon}" aria-hidden="true"></i><h3>${x.title}</h3><p>${x.text}</p><span class="why">${x.why}</span></button>`).join('')}</div>`}
+if(p){const suggestion=suggestions(p).find(x=>x.go!==featured.go);if(suggestion)h+=`<p class="home-recommendation"><strong>Suggested for ${n}:</strong> <button class="link cursor-interaction" data-go="${suggestion.go}" data-topic="${esc(suggestion.topic)}">${esc(suggestion.title)} →</button></p>`}
+h+=`<div class="section-head"><h2>Explore learning paths</h2></div>${routes()}<section class="home-tools"><h2>More ways to learn</h2><div class="home-tools-links"><button class="link cursor-interaction" data-go="guide">Practical guide →</button><button class="link cursor-interaction" data-go="concept-sounds">Sounds in context →</button><button class="link cursor-interaction" data-go="concept-ai">Photo observation notebook →</button></div></section>`}
 
-h+=`<h2 class="mt">Explore learning paths</h2>${routes()}<div class="strip"><div class="guide-text"><i data-lucide="book-open" class="guide-icon" aria-hidden="true"></i><div><strong>New to life with a dog?</strong><div class="muted">Start with the practical guide.</div></div></div><button class="link cursor-interaction" data-go="guide">Explore guide →</button></div><details class="home-future"><summary>Keep practicing <span class="badge">Self-guided activities</span></summary><div class="routes concepts"><button class="box route cursor-interaction" data-go="concept-sounds"><i data-lucide="audio-lines" aria-hidden="true"></i><h3>Sounds in context</h3><p>Barks, whines and growls, each with the situation around it.</p><span class="badge">Explore activity</span></button><button class="box route cursor-interaction" data-go="concept-ai"><i data-lucide="sparkles" aria-hidden="true"></i><h3>Photo observation notebook</h3><p>Describe a photo and record your own reasoning.</p><span class="badge">Explore activity</span></button></div></details>`}
 
 if(page==='paths')h+=`<h1>What would you like to understand?</h1><p>Choose a topic and start with one short lesson.</p>${routes()}`;
 
@@ -2870,3 +2878,4 @@ sb.auth.getSession().then(({data})=>{const u=data&&data.session&&data.session.us
 <script type="text/javascript" src="https://api.useberry.com/integrations/liveUrl/scripts/useberryScript.js"></script>
 </body>
 </html>
+

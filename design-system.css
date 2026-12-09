@@ -3,7 +3,7 @@
    No application behavior, storage or service configuration is changed here. */
 #dogapp {
   --ds-bg:#FAFAF6; --ds-surface:#FFFFFF; --ds-ink:#202620;
-  --ds-muted:#4D584F; --ds-action:#245443; --ds-hover:#E5EDDF;
+  --ds-muted:#4D584F; --ds-action:#245443; --ds-hover:#193D30;
   --ds-pressed:#123025; --ds-learn:#EDE2F5; --ds-support:#E5EDDF;
   --ds-highlight:#FFF2CC; --ds-divider:#D9DED5; --ds-control:#65705F;
   --ds-neutral:#F0F1EC; --ds-badge:#E4E7E0;
@@ -43,7 +43,7 @@
 #dogapp .route>svg {--icon-size:32px;width:32px!important;height:32px!important;color:var(--ds-action)!important;margin-top:2px;}
 #dogapp .route .why {color:var(--ds-action)!important;line-height:1.5;}
 #dogapp .routes.suggest .route {background:var(--ds-surface);}
-#dogapp .routes:not(.suggest):not(.concepts) .route:first-child {background:var(--ds-learn);}
+#dogapp .routes:not(.suggest):not(.concepts) .route:first-child {background:var(--ds-surface);}
 #dogapp .routes.concepts .route,#dogapp .route.soon {background:var(--ds-neutral);}
 #dogapp .ask-entry {background:var(--ds-support);border:1px solid var(--ds-divider);border-radius:16px;padding:24px;gap:18px;margin:0 0 32px;}
 #dogapp .ask-entry:hover {background:#D9E5D2;}
@@ -178,25 +178,6 @@
 @media(prefers-reduced-motion:reduce){#dogapp .welcome-toast {animation:none;}}
 
 
-/* One hover treatment across navigation, cards, controls and disclosures.
-   Disabled controls retain their disabled state; keyboard focus remains outlined. */
-#dogapp :is(button,a,summary,.option,.edu-choice):not(:disabled):not([aria-disabled="true"]):hover {
-  background:var(--ds-hover)!important;
-  color:var(--ds-action)!important;
-  -webkit-text-fill-color:var(--ds-action)!important;
-}
-#dogapp :is(button,a,summary,.option,.edu-choice):not(:disabled):not([aria-disabled="true"]):hover :is(span,strong,small,svg,i) {
-  color:var(--ds-action)!important;
-  -webkit-text-fill-color:var(--ds-action)!important;
-}
-/* Keep selected context labels readable when their dark base becomes sage. */
-#dogapp .contexts button[aria-pressed="true"]:hover,
-#dogapp .contexts button[aria-pressed="true"]:hover * {
-  background:var(--ds-hover)!important;color:var(--ds-action)!important;
-  -webkit-text-fill-color:var(--ds-action)!important;
-}
-#dogapp a:hover,#dogapp .link:hover {border-radius:6px;}
-
 /* Lesson counts are metadata, not disabled controls. */
 #dogapp .routes:not(.suggest):not(.concepts) .route .badge {
   background:transparent!important;border:0!important;border-radius:0;
@@ -204,3 +185,40 @@
   -webkit-text-fill-color:var(--ds-action)!important;
   font-weight:600;font-size:14px;line-height:1.5;
 }
+
+/* Surface hover is distinct from button, link and selected-control states. */
+#dogapp .route:not(:disabled):hover,#dogapp .ask-entry:not(:disabled):hover,
+#dogapp nav button:not(:disabled):hover,#dogapp .home-future>summary:hover {
+ background:var(--ds-support)!important;
+}
+#dogapp .primary:not(:disabled):hover,#dogapp .send-btn:not(:disabled):hover,
+#dogapp .useberry-task-complete:not(:disabled):hover {background:var(--ds-hover);border-color:var(--ds-hover);color:#fff!important;-webkit-text-fill-color:#fff!important;}
+#dogapp .home-support .personalize .primary:not(:disabled):hover {background:var(--ds-support);color:var(--ds-action)!important;-webkit-text-fill-color:var(--ds-action)!important;border-color:var(--ds-action);}
+#dogapp a:hover,#dogapp .link:not(:disabled):hover {text-decoration:underline;text-decoration-thickness:2px;background:transparent;}
+#dogapp .contexts button:not([aria-pressed=true]):hover {background:var(--ds-support);}
+#dogapp .contexts button[aria-pressed=true]:hover {background:var(--ds-hover)!important;}
+#dogapp .chip:not([aria-pressed=true]):hover,#dogapp .suggest-q:hover,#dogapp .fb-btn:hover,#dogapp .icon-btn:hover {background:var(--ds-support);}
+/* Home: one learning action, then exploration, then optional reference tools. */
+#dogapp main.is-home {max-width:1360px;width:100%;margin:0 auto;}
+#dogapp .is-home>h1,#dogapp .is-home .hello {margin:24px 0;}
+#dogapp .is-home .home-focus {grid-template-columns:minmax(0,1.7fr) minmax(260px,1fr);gap:24px;margin:24px 0 36px;}
+#dogapp .is-home .hero {min-height:300px;align-items:center;padding:28px;}
+#dogapp .is-home .hero .dog {align-self:center;max-height:160px;}
+#dogapp .is-home .hero p {margin-bottom:20px;}
+#dogapp .is-home .home-support .ask-entry {gap:12px;justify-content:center;}
+#dogapp .is-home .home-support .ask-text strong {font-size:22px;}
+#dogapp .is-home .home-support .personalize {gap:12px;padding:20px;}
+#dogapp .is-home .section-head {margin:32px 0 16px;}
+#dogapp .is-home .routes {gap:20px;}
+#dogapp .is-home .route {display:flex;flex-direction:column;align-items:flex-start;gap:0;min-height:224px;padding:24px;}
+#dogapp .is-home .route>svg {margin:0 0 16px;width:32px!important;height:32px!important;}
+#dogapp .is-home .route h3 {font-size:22px;margin:0 0 10px;}
+#dogapp .is-home .route p {margin:0 0 20px;}
+#dogapp .is-home .route .badge {margin-top:auto;}
+#dogapp .is-home .guide-icon,#dogapp .is-home .bot-avatar svg {width:32px!important;height:32px!important;flex-shrink:0;}
+#dogapp .home-recommendation {margin:0 0 28px;line-height:1.6;}
+#dogapp .home-tools {margin-top:32px;padding-top:24px;border-top:1px solid var(--ds-divider);}
+#dogapp .home-tools h2 {font-size:22px;}
+#dogapp .home-tools-links {display:flex;gap:12px 28px;flex-wrap:wrap;}
+@media(max-width:900px){#dogapp .is-home .home-focus{grid-template-columns:1fr}#dogapp .is-home .home-support{display:grid;grid-template-columns:1fr 1fr}#dogapp .is-home .home-support:has(>.ask-entry:only-child){grid-template-columns:1fr}}
+@media(max-width:600px){#dogapp .is-home .home-support{grid-template-columns:1fr}#dogapp .is-home .hero{min-height:0;padding:24px}#dogapp .is-home .route{min-height:0;padding:20px}#dogapp .home-tools-links{flex-direction:column;align-items:flex-start;gap:4px}}
