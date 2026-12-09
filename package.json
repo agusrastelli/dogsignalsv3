@@ -1,0 +1,1 @@
+{"name":"dogsignals-v3","private":true,"scripts":{"test":"node test-learning.cjs && node test-integration.cjs"},"devDependencies":{"jsdom":"26.1.0"}}
