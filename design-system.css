@@ -254,3 +254,20 @@
  #dogapp.sidebar-collapsed button:hover>.nav-label,#dogapp.sidebar-collapsed button:focus-visible>.nav-label {opacity:1;visibility:visible;}
  #dogapp.sidebar-collapsed .brand:focus-visible {outline-offset:2px;}
 }
+
+/* Animate the desktop rail, keeping the toggle in a stable position. */
+@media(min-width:601px){
+ #dogapp:not(.is-onboarding){transition:grid-template-columns 240ms cubic-bezier(.2,0,0,1);}
+ #dogapp aside{transition:padding 240ms cubic-bezier(.2,0,0,1),gap 240ms cubic-bezier(.2,0,0,1);}
+ #dogapp aside .brand{min-height:64px;flex-shrink:0;}
+ #dogapp .sidebar-toggle,#dogapp.sidebar-collapsed .sidebar-toggle{
+  align-self:flex-start;margin-left:6px;background:transparent;border-color:transparent;
+ }
+ #dogapp .sidebar-toggle:hover{background:var(--ds-support);border-color:var(--ds-divider);}
+ #dogapp .sidebar-toggle svg{transition:transform 200ms ease;}
+ #dogapp nav button{white-space:nowrap;min-height:48px;transition:background-color 140ms ease,padding 240ms ease;}
+ #dogapp.sidebar-collapsed .nav-label{transition:opacity 120ms ease;}
+}
+@media(prefers-reduced-motion:reduce){
+ #dogapp:not(.is-onboarding),#dogapp aside,#dogapp .sidebar-toggle svg,#dogapp nav button,#dogapp .nav-label{transition:none!important;}
+}
