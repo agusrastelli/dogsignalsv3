@@ -233,3 +233,24 @@
 #dogapp .composer-box:focus-within {outline:2px solid var(--ds-action);outline-offset:2px;}
 #dogapp .composer .chat-disclaimer {display:none;}
 @media(max-width:600px){#dogapp .composer-box{gap:8px;padding:8px}#dogapp main.is-chat .composer{padding-bottom:16px!important}}
+
+/* Compact desktop navigation; mobile retains its existing drawer. */
+#dogapp .sidebar-toggle,#dogapp .sidebar-profile {display:none;}
+@media(min-width:601px){
+ #dogapp .sidebar-toggle {display:grid;place-items:center;align-self:flex-end;width:44px;height:44px;flex-shrink:0;padding:0;border:1px solid var(--ds-divider);border-radius:12px;background:var(--ds-surface);color:var(--ds-action)!important;}
+ #dogapp .sidebar-toggle:hover,#dogapp .sidebar-profile:hover {background:var(--ds-support);}
+ #dogapp .sidebar-toggle svg,#dogapp .sidebar-profile svg {width:22px!important;height:22px!important;}
+ #dogapp.sidebar-collapsed:not(.is-onboarding) {grid-template-columns:80px minmax(0,1fr);}
+ #dogapp.sidebar-collapsed aside {padding:20px 12px;align-items:center;overflow:visible;gap:20px;z-index:20;}
+ #dogapp.sidebar-collapsed .brand {justify-content:center;width:44px;min-height:44px;padding:0;}
+ #dogapp.sidebar-collapsed .brand>span {display:none;}
+ #dogapp.sidebar-collapsed .sidebar-toggle {align-self:center;}
+ #dogapp.sidebar-collapsed .sidebar-toggle svg {transform:rotate(180deg);}
+ #dogapp.sidebar-collapsed .menu-panel {width:100%;flex:1;min-height:0;}
+ #dogapp.sidebar-collapsed nav button {position:relative;display:flex;align-items:center;justify-content:center;width:56px;height:48px;min-height:48px;padding:0;gap:0;}
+ #dogapp.sidebar-collapsed #dog-profile {display:none;}
+ #dogapp.sidebar-collapsed .sidebar-profile {position:relative;display:grid;place-items:center;margin-top:auto;min-height:48px;width:56px;padding:0;border:0;border-radius:12px;background:var(--ds-support);}
+ #dogapp.sidebar-collapsed .nav-label {position:absolute;left:calc(100% + 14px);top:50%;transform:translateY(-50%);padding:8px 12px;border:1px solid var(--ds-divider);border-radius:8px;background:var(--ds-surface);color:var(--ds-ink)!important;box-shadow:0 3px 12px #20262014;white-space:nowrap;pointer-events:none;opacity:0;visibility:hidden;font-size:14px;line-height:1.5;z-index:30;}
+ #dogapp.sidebar-collapsed button:hover>.nav-label,#dogapp.sidebar-collapsed button:focus-visible>.nav-label {opacity:1;visibility:visible;}
+ #dogapp.sidebar-collapsed .brand:focus-visible {outline-offset:2px;}
+}
