@@ -64,7 +64,7 @@ Los espacios superiores e inferiores se definen por relación entre bloques. No 
 
 La lección principal usa lila, la entrada a preguntas usa salvia y las sugerencias o la invitación a personalizar usan manteca. Las tarjetas de conceptos usan un fondo neutro y la etiqueta de disponibilidad. Se conserva el contenido existente, incluidos los estados con y sin perfil y el progreso real.
 
-Esta aplicación unifica la presentación actual. No implementa una nueva clasificación por personas ni reordena las rutas de aprendizaje. La composición de dos columnas de la propuesta B puede abordarse como un cambio posterior de estructura.
+La opción B ya se aplica al dashboard: lección principal a la izquierda y preguntas a la derecha. Sin perfil, la tarjeta manteca de personalización aparece debajo de preguntas. Las sugerencias quedan debajo del bloque principal. La guía aparece antes de las ideas futuras, que se agrupan en un desplegable cerrado por defecto. Por debajo de 900 px se usa una columna, con el mismo orden de lectura y teclado. No se modifica la clasificación por personas ni las rutas de aprendizaje.
 
 ### Iconos
 
@@ -105,9 +105,9 @@ Los bordes decorativos suaves no identifican por sí solos un control. El foco u
 
 ## Implementación y protección de V3
 
-`design-system.css` se carga después de los estilos existentes mediante una única línea agregada a `index.html`. La hoja contiene los tokens y las reglas de componentes. Algunas declaraciones usan `!important` para superar las reglas heredadas del HTML exportado. Los cambios futuros de paleta deben hacerse aquí.
+`design-system.css` se carga después de los estilos existentes mediante una línea agregada a `index.html`. El layout B agrega contenedores exclusivamente en la plantilla Home. La hoja contiene los tokens y las reglas de componentes. Algunas declaraciones usan `!important` para superar las reglas heredadas del HTML exportado. Los cambios futuros de paleta deben hacerse aquí.
 
-Se verificó que los **10 bloques de script son idénticos byte por byte** a la versión anterior. Permanecen intactos Supabase, autenticación, claves de almacenamiento, progreso, chat, onboarding, atributos de eventos y dependencias externas. Se verificó también la sintaxis de los scripts inline con Node.
+En la aplicación inicial del sistema se verificó que los **10 bloques de script eran idénticos byte por byte**. En la incorporación del layout B, el único cambio de JavaScript está dentro de la plantilla de Home: contenedores de presentación, orden de tarjetas y un desplegable nativo para conceptos. Permanecen intactos Supabase, autenticación, claves de almacenamiento, progreso, chat, onboarding, atributos de eventos y dependencias externas. Se verificó también la sintaxis de los scripts inline con Node.
 
 No se ha realizado una prueba autenticada con una cuenta del usuario. La identidad del código reduce el riesgo funcional, pero no sustituye una comprobación visual y de uso de todas las pantallas.
 
@@ -118,3 +118,7 @@ Comprobar Home general y con perfil, menú móvil, inicio de sesión, pasos de p
 ### Reversión
 
 Quitar la línea `<link rel="stylesheet" href="./design-system.css">` de `index.html` restaura la presentación anterior, sin cambios de datos ni migraciones.
+
+## Validación del layout B
+
+Se renderizó la plantilla Home en cuatro estados: con y sin perfil, con y sin lección completada. Los atributos de navegación y acciones coinciden con los de la versión anterior. Se comprobaron progreso, personalización condicional, orden de la guía, conceptos cerrados por defecto, HTML balanceado y ausencia de botones anidados. Los scripts inline pasan la comprobación de sintaxis. Todo el código fuera de la plantilla Home permanece idéntico.
