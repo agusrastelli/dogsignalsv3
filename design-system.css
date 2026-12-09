@@ -3,7 +3,7 @@
    No application behavior, storage or service configuration is changed here. */
 #dogapp {
   --ds-bg:#FAFAF6; --ds-surface:#FFFFFF; --ds-ink:#202620;
-  --ds-muted:#4D584F; --ds-action:#245443; --ds-hover:#193D30;
+  --ds-muted:#4D584F; --ds-action:#245443; --ds-hover:#E5EDDF;
   --ds-pressed:#123025; --ds-learn:#EDE2F5; --ds-support:#E5EDDF;
   --ds-highlight:#FFF2CC; --ds-divider:#D9DED5; --ds-control:#65705F;
   --ds-neutral:#F0F1EC; --ds-badge:#E4E7E0;
@@ -42,13 +42,13 @@
 #dogapp .route p {margin:0 0 20px;max-width:48ch;}
 #dogapp .route>svg {--icon-size:32px;width:32px!important;height:32px!important;color:var(--ds-action)!important;margin-top:2px;}
 #dogapp .route .why {color:var(--ds-action)!important;line-height:1.5;}
-#dogapp .routes.suggest .route {background:var(--ds-highlight);}
+#dogapp .routes.suggest .route {background:var(--ds-surface);}
 #dogapp .routes:not(.suggest):not(.concepts) .route:first-child {background:var(--ds-learn);}
 #dogapp .routes.concepts .route,#dogapp .route.soon {background:var(--ds-neutral);}
 #dogapp .ask-entry {background:var(--ds-support);border:1px solid var(--ds-divider);border-radius:16px;padding:24px;gap:18px;margin:0 0 32px;}
 #dogapp .ask-entry:hover {background:#D9E5D2;}
-#dogapp .ask-entry .bot-avatar {width:52px;height:52px;--icon-size:30px;background:var(--ds-surface);border:0;}
-#dogapp .ask-entry .bot-avatar svg {width:30px!important;height:30px!important;}
+#dogapp .ask-entry .bot-avatar {width:32px;height:32px;--icon-size:32px;background:transparent;border:0;border-radius:0;padding:0;color:var(--ds-action)!important;}
+#dogapp .ask-entry .bot-avatar svg {width:32px!important;height:32px!important;color:var(--ds-action)!important;stroke-width:2;}
 #dogapp .ask-text {gap:6px;}
 #dogapp .ask-text strong {font-size:20px;line-height:1.3;}
 #dogapp .ask-go {color:var(--ds-action)!important;text-decoration:underline;text-underline-offset:4px;}
@@ -176,3 +176,23 @@
 @keyframes ds-toast-in {from {opacity:0;transform:translateX(12px)}to {opacity:1;transform:translateX(0)}}
 @media(max-width:600px){#dogapp .welcome-toast {top:76px;right:16px;padding:12px;}}
 @media(prefers-reduced-motion:reduce){#dogapp .welcome-toast {animation:none;}}
+
+
+/* One hover treatment across navigation, cards, controls and disclosures.
+   Disabled controls retain their disabled state; keyboard focus remains outlined. */
+#dogapp :is(button,a,summary,.option,.edu-choice):not(:disabled):not([aria-disabled="true"]):hover {
+  background:var(--ds-hover)!important;
+  color:var(--ds-action)!important;
+  -webkit-text-fill-color:var(--ds-action)!important;
+}
+#dogapp :is(button,a,summary,.option,.edu-choice):not(:disabled):not([aria-disabled="true"]):hover :is(span,strong,small,svg,i) {
+  color:var(--ds-action)!important;
+  -webkit-text-fill-color:var(--ds-action)!important;
+}
+/* Keep selected context labels readable when their dark base becomes sage. */
+#dogapp .contexts button[aria-pressed="true"]:hover,
+#dogapp .contexts button[aria-pressed="true"]:hover * {
+  background:var(--ds-hover)!important;color:var(--ds-action)!important;
+  -webkit-text-fill-color:var(--ds-action)!important;
+}
+#dogapp a:hover,#dogapp .link:hover {border-radius:6px;}
