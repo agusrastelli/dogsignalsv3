@@ -40,3 +40,28 @@
 #dogapp .edu-page :is(a,button,summary,textarea,input):focus-visible{outline:3px solid #245443!important;outline-offset:4px!important}
 #dogapp .edu-save{margin-top:24px;font-size:15px}
 @media(max-width:700px){#dogapp .edu-catalogue{grid-template-columns:1fr}#dogapp .edu-steps{gap:8px}#dogapp .edu-steps li{padding:8px 10px;font-size:15px}#dogapp .edu-page .box{padding:20px}#dogapp .edu-choice{padding:12px}#dogapp .edu-choice:has(input:checked){padding:11px}#dogapp .edu-page .actions>*{max-width:100%;white-space:normal}#dogapp .edu-page details{padding:14px}}
+/* Match the original photo lesson: context pair, image + explanation, guided/practice split. */
+#dogapp .edu-photo-figure{margin:0;min-width:0}
+#dogapp .edu-photo-figure img.photo{display:block;width:100%;height:auto;max-height:540px;object-fit:contain;background:#F0F1EC;border-radius:14px}
+#dogapp .edu-photo-figure figcaption p{font-size:13px;line-height:1.5;margin:10px 0}
+#dogapp .edu-photo-figure figcaption a{font-size:inherit}
+#dogapp .edu-photo-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start;margin:28px 0}
+#dogapp .edu-photo-layout.is-expanded{grid-template-columns:1fr}
+#dogapp .edu-photo-layout.is-expanded img.photo{max-height:none}
+#dogapp .edu-photo-layout .practice-content{min-width:0}
+#dogapp .edu-photo-layout .edu-question{margin:0}
+#dogapp .edu-photo-layout .edu-question legend{font-size:21px;margin-top:20px}
+#dogapp .edu-photo-layout .edu-scenario{background:#EDE2F5!important;padding:18px;border-radius:12px}
+#dogapp .edu-photo-layout .edu-scenario p{margin:10px 0 0}
+#dogapp .edu-photo-layout .edu-scenario .muted{font-size:14px}
+#dogapp .edu-learn .lesson-section:first-child{margin-top:0;padding-top:0;border-top:0}
+#dogapp .edu-learn .lesson-examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#dogapp .edu-learn .lesson-example{min-width:0}
+#dogapp .edu-learn .lesson-example h3{font-size:23px}
+#dogapp .edu-learn .lesson-example p:last-child{margin-bottom:0}
+#dogapp .edu-page .wsteps{padding:0;list-style:none}
+#dogapp .edu-page .wsteps li{display:flex;gap:16px;margin:20px 0;align-items:flex-start}
+#dogapp .edu-page .wsteps .n{flex:none}
+#dogapp .edu-page .edu-deeper h3{margin:24px 0 10px}
+#dogapp .edu-page .lesson-summary{margin-top:28px}
+@media(max-width:900px){#dogapp .edu-photo-layout{grid-template-columns:1fr}#dogapp .edu-photo-figure img.photo{max-height:460px}#dogapp .edu-learn .lesson-examples{grid-template-columns:1fr}}

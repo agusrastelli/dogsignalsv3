@@ -214,5 +214,15 @@ guide('Observation notes','whole-body',[
 ('Describe the event','Write the date, location, who was present and what happened immediately before. Describe visible movement and sound instead of assigning motives.'),('Keep possibilities separate','List what could explain the observation and what information is missing. Include duration, recovery and any recent health or routine changes.'),('Choose a safe next step','Reduce pressure, meet an immediate need or seek appropriate help. Use naturally occurring observations. Never provoke a reaction to complete a record.')],'body merck')
 D['paths']=[dict(id='path',title='Understand their language',description='Read the whole dog, consider context and respond with care.'),dict(id='everyday',title='Everyday situations',description='Apply observation skills to walks, visitors, resources and time alone.'),dict(id='first-dog',title='Your first dog',description='Build routines, teach with rewards and recognize when more support is needed.')]
 D['glossary']=[['Observation','What you can describe directly, such as a head turn or a change in distance.'],['Interpretation','A possible explanation for observations; it may need more evidence.'],['Reinforcement','A consequence that makes a behavior more likely in similar conditions.'],['Management','Changing access or the environment to prevent difficult or unsafe situations.'],['Desensitization','Gradual exposure at an intensity the individual can manage, adjusted to the response.'],['Counterconditioning','Building a different association with something through carefully arranged experiences.'],['Threshold','A practical description of difficulty or response, not a fixed number or universal boundary.'],['Trigger','An event associated with a response; it may not be the only contributing factor.'],['Baseline','The individual’s usual pattern against which changes can be compared.'],['Recovery','How behavior changes after an event and how long settling takes.'],['Generalization','Using learning across different settings; it often needs additional practice.']]
+# Visual lesson package: neutral photo observations and explicitly hypothetical contexts.
+visual=json.loads(Path(__file__).with_name('visual-content.json').read_text())
+D['photos']=visual['photos']
+D['assessmentVersion']='photo-v1'
+for lesson in D['lessons']:
+    v=visual['lessons'][lesson['id']]
+    lesson['visual']={k:v[k] for k in ['learn','practice','focus','missing','comparisons']}
+    decision=lesson['practice'][v['responseIndex']]
+    context={**v['contextQuestion'],'scene':decision['scene']}
+    lesson['practice']=[v['observationQuestion'],context,decision]
 Path(__file__).with_name('curriculum.js').write_text('/* Original educational scenarios; bibliography and evidence notes below. */\nwindow.DOG_CURRICULUM = '+json.dumps(D,ensure_ascii=False,indent=2)+';\n')
 print(f"Built {len(D['lessons'])} new lessons, {len(D['guides'])} guides, {len(D['sources'])} references")
