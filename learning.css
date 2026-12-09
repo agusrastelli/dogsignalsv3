@@ -30,8 +30,9 @@
 #dogapp .edu-page textarea{box-sizing:border-box;min-height:120px;width:100%;padding:14px;border:1px solid #65705F;border-radius:10px;background:#fff;color:#202620;font:inherit;line-height:1.6;resize:vertical}
 #dogapp .edu-page input[type=file]{max-width:100%;font:inherit}
 #dogapp .edu-photo{display:block;max-width:100%;max-height:480px;object-fit:contain;margin:20px 0;border-radius:16px}
-#dogapp .edu-page details{margin:20px 0;padding:18px;border:1px solid #D9DED5;border-radius:12px;background:#fff}
-#dogapp .edu-page summary{min-height:44px;cursor:pointer;font-weight:700;line-height:1.5}
+#dogapp .edu-page details{--disclosure-padding:18px;margin:20px 0;padding:var(--disclosure-padding);border:1px solid #D9DED5;border-radius:12px;background:#fff}
+#dogapp .edu-page summary{min-height:56px;cursor:pointer;font-weight:700;line-height:1.5;margin:calc(-1 * var(--disclosure-padding));padding:var(--disclosure-padding);border-radius:11px;transition:background-color .15s ease}
+#dogapp .edu-page details[open]>summary{margin-bottom:var(--disclosure-padding)}
 #dogapp .edu-page details h2{font-size:24px;margin:24px 0 10px}
 #dogapp .edu-page summary:hover{color:#245443;background:#E5EDDF}
 #dogapp .edu-refs{padding-left:24px;overflow-wrap:anywhere}
@@ -39,7 +40,7 @@
 #dogapp .edu-page dd{margin:6px 0 20px}
 #dogapp .edu-page :is(a,button,summary,textarea,input):focus-visible{outline:3px solid #245443!important;outline-offset:4px!important}
 #dogapp .edu-save{margin-top:24px;font-size:15px}
-@media(max-width:700px){#dogapp .edu-catalogue{grid-template-columns:1fr}#dogapp .edu-steps{gap:8px}#dogapp .edu-steps li{padding:8px 10px;font-size:15px}#dogapp .edu-page .box{padding:20px}#dogapp .edu-choice{padding:12px}#dogapp .edu-choice:has(input:checked){padding:11px}#dogapp .edu-page .actions>*{max-width:100%;white-space:normal}#dogapp .edu-page details{padding:14px}}
+@media(max-width:700px){#dogapp .edu-catalogue{grid-template-columns:1fr}#dogapp .edu-steps{gap:8px}#dogapp .edu-steps li{padding:8px 10px;font-size:15px}#dogapp .edu-page .box{padding:20px}#dogapp .edu-choice{padding:12px}#dogapp .edu-choice:has(input:checked){padding:11px}#dogapp .edu-page .actions>*{max-width:100%;white-space:normal}#dogapp .edu-page details{--disclosure-padding:14px}}
 /* Match the original photo lesson: context pair, image + explanation, guided/practice split. */
 #dogapp .edu-photo-figure{margin:0;min-width:0}
 #dogapp .edu-photo-figure img.photo{display:block;width:100%;height:auto;max-height:540px;object-fit:contain;background:#F0F1EC;border-radius:14px}
@@ -65,3 +66,7 @@
 #dogapp .edu-page .edu-deeper h3{margin:24px 0 10px}
 #dogapp .edu-page .lesson-summary{margin-top:28px}
 @media(max-width:900px){#dogapp .edu-photo-layout{grid-template-columns:1fr}#dogapp .edu-photo-figure img.photo{max-height:460px}#dogapp .edu-learn .lesson-examples{grid-template-columns:1fr}}
+
+/* Worked examples are a sequence, not a selected/completed state. */
+#dogapp .wsteps li:last-child{background:#fffffa;border-color:var(--soft-line)}
+@media(prefers-reduced-motion:reduce){#dogapp .edu-page summary{transition:none}}
